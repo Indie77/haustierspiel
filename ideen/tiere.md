@@ -42,7 +42,8 @@ So haben es sich die Kinder ausgedacht, und so hat es der Kursleiter festgehalte
 | **Stachelwal** 🐋 | ✅ ganz viele (Miran sagt 8) | 200 € | Richtig groß, richtig lieb, mit ganz tiefer Stimme. Läuft auf zwei Beinen und hat Stacheln auf dem Rücken. |
 | **Hornhund** | ✅❌ | 60 € | Ein Hund mit 3 roten Hörnern. So in der Mitte: nicht so böse, aber auch nicht ganz zahm. Man kann ihn zähmen. Daneben steht „6 min“. |
 | **Hirsch** 🦌 | ✅✅ | 100 € | Lieb. |
-| **Igel** 🦔 (Seite 2) | ✅✅✅ und ❌❌❌❌ | 50 Cent | Mit Stacheln und einem Schmetterling auf dem Rücken. Zähmen kostet 30 €: füttern, streicheln, sauber machen und eine Woche lang in den Park gehen. Auf dem Blatt steht „der Igel mit den Pfoten“. |
+| **Schmetterling** 🦋 (Seite 2) | ✅✅✅❌ | 50 Cent | Ganz klein, darum so billig. Zum Zähmen muss man ihn nur füttern. Er kann explodieren 💥 (das machen wir ein anderes Mal). |
+| **Igel mit den roten Stacheln** 🦔 (Seite 2) | ❌❌❌ | ? | Rote Stacheln und rote Punkte. Zähmen kostet 30 €: zweimal pro Woche mit ihm in den Park gehen, sauber machen, füttern und streicheln. |
 
 ---
 
@@ -50,4 +51,5 @@ So haben es sich die Kinder ausgedacht, und so hat es der Kursleiter festgehalte
 
 - Was heißt „6 min“ beim Hornhund?
 - Hat der Hornwolf 3 oder 5 rote Kreuze?
+- Was kostet der Igel mit den roten Stacheln?
 - Wofür bekommt man im Spiel Geld? 🪙 (Vielleicht aus Mirans grünen Löchern?)
