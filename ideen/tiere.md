@@ -25,6 +25,17 @@ So haben es sich die Kinder ausgedacht, und so hat es der Kursleiter festgehalte
   rote Kreuze dazu. Hat es ganz viele, ist es irgendwann **weg**. 😢 Bei einem sehr lieben Tier wie dem Stachelwal
   dauert das aber sehr lange.
 
+### Was ein Tier zum Zahmwerden braucht 📋
+
+Jedes Tier hat **eigene Anforderungen**, bevor es zahm werden kann: Dinge, die man mit ihm gemacht haben muss.
+
+- **Am Anfang** sind das die allgemeinen vier Sachen: Streicheln, Reinigen, Spielen und Füttern.
+- **Später** kann ein Tier auch **besondere** Anforderungen haben, die nur zu ihm passen. Beispiele von den Kindern:
+  - Der **Schmetterling** braucht nur Futter.
+  - Mit dem **Igel mit den roten Stacheln** muss man zweimal pro Woche in den Park gehen.
+  - Mit dem **Hornwolf** muss man in den Park an die frische Luft.
+  - Manche Tiere kosten Geld fürs Zähmen (Hornwolf 90 €, Igel 30 €).
+
 **Für Version 1:** nur diese vier Sachen, also Streicheln, Reinigen, Spielen und Füttern.
 
 **Für später:** Auf einem Tier, das unser Freund ist, kann man vielleicht **reiten** 🐎 und damit sogar
