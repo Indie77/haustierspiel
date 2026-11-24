@@ -15,12 +15,7 @@ Beschriftungen auf dem Bild sind in verbesserter Rechtschreibung abgeschrieben.
 ## Bild 2: Die Gehege 🏡
 
 - **„Unterschiedliche Gehege“**: Die Pfeile zeigen auf verschiedene Gehege.
-- Links ist ein Gehege mit einem Tier darin. Es hat eine rote Krone oder einen roten Kamm und rote Punkte.
-- In der Mitte steht etwas Großes, rechts ist noch ein Gehege.
-
----
-
-## Noch offen
-
-- Was für ein Tier liegt im linken Gehege?
-- Was ist das Große in der Mitte des zweiten Bildes?
+- Links ist ein Gehege mit einem **Hornwolf** darin, mit roten Hörnern und roten Punkten. Den Hornwolf haben sich
+  Karl und Miran zusammen ausgedacht. 🐺
+- In der Mitte ist ein **Gehege für Schmetterlinge**, eine Art Voliere. 🦋
+- Rechts ist noch ein Gehege.
