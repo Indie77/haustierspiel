@@ -9,7 +9,8 @@ Später suchen wir gemeinsam aus, was wir bauen.
 |---|---|---|---|
 | HF | Wie man sich um die Tiere kümmert | [hf.md](hf.md) | [Foto](bilder/hf.jpg) |
 | Miran | Welten zum Steuern und Springen | [miran.md](miran.md) | [Foto](bilder/miran.jpg) |
-| Karl | Hintergründe und Tiere | kommt noch | kommt noch |
+| Karl | Hintergründe: draußen und die Gehege | [karl.md](karl.md) | [Foto](bilder/karl-hintergruende.jpg) |
+| Karl | Tiere | kommt noch | kommt noch |
 
 ## Der Plan (erster Entwurf)
 
