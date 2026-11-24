@@ -38,17 +38,16 @@ So haben es sich die Kinder ausgedacht, und so hat es der Kursleiter festgehalte
 |---|---|---|---|
 | **Hornwolf** 🐺 | ❌ wild (auf dem Bild 5 rote Kreuze, erzählt wurden 3) | 60 € | Ganz schön böse. Zähmen kostet 90 €, dazu lieb sein, streicheln, spielen, füttern und mit ihm in den Park an die frische Luft gehen. |
 | **Katzenfisch** 🐱🐟 | ✅✅✅ | – | Ganz lieb. |
-| **Hundevogel** 🐶🐦 | ✅✅✅ | 168 €? | Auf dem Bild stehen auch 34 €, 90 € und ein Geschenk. 🎁 |
+| **Hundevogel** 🐶🐦 | ✅✅✅ | 90 € oder geschenkt 🎁 | Ganz schön lieb. Man kann ihn auch geschenkt bekommen. |
 | **Stachelwal** 🐋 | ✅ ganz viele (Miran sagt 8) | 200 € | Richtig groß, richtig lieb, mit ganz tiefer Stimme. Läuft auf zwei Beinen und hat Stacheln auf dem Rücken. |
-| **Hornhund** | ✅❌ | 60 € | Mit roten Hörnern. Daneben steht „6 min“. |
-| **Hirsch** 🦌 | ✅ | 100 € | |
+| **Hornhund** | ✅❌ | 60 € | Ein Hund mit 3 roten Hörnern. So in der Mitte: nicht so böse, aber auch nicht ganz zahm. Man kann ihn zähmen. Daneben steht „6 min“. |
+| **Hirsch** 🦌 | ✅✅ | 100 € | Lieb. |
 | **Igel** 🦔 (Seite 2) | ✅✅✅ und ❌❌❌❌ | 50 Cent | Mit Stacheln und einem Schmetterling auf dem Rücken. Zähmen kostet 30 €: füttern, streicheln, sauber machen und eine Woche lang in den Park gehen. Auf dem Blatt steht „der Igel mit den Pfoten“. |
 
 ---
 
 ## Noch offen
 
-- Was bedeuten beim Hundevogel die 34 €, die 90 € und das Geschenk?
 - Was heißt „6 min“ beim Hornhund?
 - Hat der Hornwolf 3 oder 5 rote Kreuze?
 - Wofür bekommt man im Spiel Geld? 🪙 (Vielleicht aus Mirans grünen Löchern?)
