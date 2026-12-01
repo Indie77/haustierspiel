@@ -15,6 +15,9 @@ ineinander über, und die Markenzeichen von beiden kommen an ihren Platz. Die wi
 (seine Ikonen) bleiben immer dabei. Der ganze Körper wird als eine Form mit einem Umriss gemalt, darum gibt es keine
 Klebekante. Dieselben zwei Tiere sehen bei jedem Wurf ein bisschen anders aus.
 
+Mit dem Knopf **Aufnehmen** wird die Tierkarte als kleines GIF aufgenommen, solange man würfelt (höchstens 90
+Sekunden). Beim **Stopp** wird das GIF gespeichert. Auf claude.ai fragt die Seite dafür vorher um Erlaubnis.
+
 ![Alle Tiere](ideen/bilder/alle-tiere.png)
 
 ![Mischungen](ideen/bilder/mischungen.png)
@@ -37,6 +40,8 @@ und die Adresse öffnen, die dann angezeigt wird (meistens http://localhost:5173
 
 - `src/tiere.ts`: die Liste aller Tiere. Ein neues Tier ist ein neuer Eintrag mit Namen und Bauplan.
 - `src/wesen.ts`: der Bauplan, das Mischen und das Malen.
+- `src/aufnahme.ts`: nimmt die Karte als GIF auf.
+- `src/speichern.ts`: speichert das GIF auf dem Gerät.
 - `src/mixer.ts`: wie aus zwei Tieren ein neues wird.
 - `src/main.ts`: verbindet den Würfel mit dem Mixer und zeigt das Tier an.
 - `src/style.css`: Farben und Aussehen.

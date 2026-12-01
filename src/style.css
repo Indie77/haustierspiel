@@ -74,3 +74,39 @@ h1 { font-size: clamp(1.8rem, 8vw, 2.2rem); margin: 0 0 4px; }
   25% { transform: rotate(-12deg); }
   75% { transform: rotate(12deg); }
 }
+
+/* Würfel und Aufnahme-Knopf nebeneinander */
+.knoepfe {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.aufnahme {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 0 20px;
+  border: 2px solid var(--schrift);
+  border-radius: 999px;
+  background: var(--karte);
+  color: var(--schrift);
+  font: 600 1.1rem system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.aufnahme .punkt {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #e0344a;
+}
+.aufnahme.laeuft { background: #e0344a; border-color: #e0344a; color: #fff; }
+.aufnahme.laeuft .punkt { background: #fff; border-radius: 3px; animation: blinken 1s infinite; }
+@keyframes blinken { 50% { opacity: 0.3; } }
+@media (prefers-reduced-motion: reduce) { .aufnahme.laeuft .punkt { animation: none; } }
+
+.meldung { min-height: 1.5em; margin: 12px 0 0; color: var(--leise); }
