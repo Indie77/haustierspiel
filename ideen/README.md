@@ -10,6 +10,7 @@ Später suchen wir gemeinsam aus, was wir bauen.
 | HF | Wie man sich um die Tiere kümmert | [hf.md](hf.md) | [Foto](bilder/hf.jpg) |
 | Miran | Welten zum Steuern und Springen | [miran.md](miran.md) | [Foto](bilder/miran.jpg) |
 | Karl | Hintergründe: draußen und die Gehege | [karl.md](karl.md) | [Foto](bilder/karl-hintergruende.jpg) |
+| Alle, vorgelesen von Julian | Die Tierliste: 33 Tiere | [tierliste.md](tierliste.md) | – |
 | Karl und Miran | Die Tiere und wie man sie zähmt | [tiere.md](tiere.md) | [Seite 1](bilder/tiere-1.jpg), [Seite 2](bilder/tiere-2.jpg) |
 
 ## Der Plan (erster Entwurf)
