@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tier-Mixer</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Tier-Mixer</h1>
+      <p class="hilfe">Tipp auf den Würfel, dann entsteht ein neues Tier!</p>
+
+      <div id="tier" class="tier">
+        <div class="bild">
+          <span id="kopf" class="haelfte kopf">❓</span><span id="koerper" class="haelfte koerper">❓</span>
+        </div>
+        <h2 id="name">Noch kein Tier</h2>
+        <p id="rezept" class="rezept"></p>
+      </div>
+
+      <button id="wuerfel" class="wuerfel" aria-label="Würfeln">🎲</button>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

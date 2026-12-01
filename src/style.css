@@ -1,0 +1,75 @@
+:root {
+  --hintergrund: #fff7e6;
+  --karte: #ffffff;
+  --schrift: #3b2a1a;
+  --leise: #8a6f55;
+  --knopf: #ffcc4d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--hintergrund);
+  color: var(--schrift);
+  font-family: system-ui, sans-serif;
+  display: grid;
+  place-items: center;
+}
+
+main {
+  width: 100%;
+  max-width: 480px;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+h1 { font-size: 2.2rem; margin: 0 0 4px; }
+.hilfe { color: var(--leise); margin: 0 0 24px; font-size: 1.1rem; }
+
+.tier {
+  background: var(--karte);
+  border-radius: 24px;
+  padding: 24px 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 28px;
+}
+
+/* Das Bild: links die Kopf-Hälfte vom ersten Tier, rechts die Körper-Hälfte vom zweiten. */
+.bild {
+  display: flex;
+  justify-content: center;
+  font-size: 140px;
+  line-height: 1;
+  height: 160px;
+}
+.haelfte {
+  display: inline-block;
+  width: 0.5em;
+  overflow: hidden;
+}
+.kopf { text-align: left; }
+.koerper { direction: rtl; }
+
+.tier h2 { font-size: 2rem; margin: 12px 0 4px; }
+.rezept { color: var(--leise); font-size: 1.2rem; margin: 0; min-height: 1.5em; }
+
+.wuerfel {
+  font-size: 72px;
+  width: 128px;
+  height: 128px;
+  border: none;
+  border-radius: 32px;
+  background: var(--knopf);
+  cursor: pointer;
+  box-shadow: 0 6px 0 #d9a520;
+}
+.wuerfel:active { transform: translateY(4px); box-shadow: 0 2px 0 #d9a520; }
+
+.wackeln { animation: wackeln 0.4s; }
+@keyframes wackeln {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-12deg); }
+  75% { transform: rotate(12deg); }
+}
