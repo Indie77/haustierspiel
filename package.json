@@ -6,7 +6,8 @@
   "scripts": {
     "start": "vite",
     "build": "tsc && vite build",
-    "check": "tsc"
+    "check": "tsc",
+    "handy": "node tools/handy.mjs"
   },
   "devDependencies": {
     "typescript": "^7.0.2",

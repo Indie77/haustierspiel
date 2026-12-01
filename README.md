@@ -30,5 +30,13 @@ und die Adresse öffnen, die dann angezeigt wird (meistens http://localhost:5173
 - `src/main.ts`: verbindet den Würfel mit dem Mixer und zeigt das Tier an.
 - `src/style.css`: Farben und Aussehen.
 - `index.html`: die Seite selbst.
+- `tools/handy.mjs`: baut die Handy-Webseite.
+
+### Auf dem Handy
+
+Der Tier-Mixer ist als Webseite auf claude.ai: https://claude.ai/artifact/7opgN6XdpRJLK7kdnyaaue
+
+`npm run handy` baut die Seite neu als eine einzige Datei, `dist/handy.html`. Die wird dann unter derselben Adresse
+neu hochgeladen.
 
 `npm run check` prüft, ob der TypeScript-Code stimmt.
