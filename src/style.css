@@ -43,21 +43,14 @@ h1 { font-size: 2.2rem; margin: 0 0 4px; }
   margin-bottom: 28px;
 }
 
-/* Das Bild: links die Kopf-Hälfte vom ersten Tier, rechts die Körper-Hälfte vom zweiten. */
+/* Das Bild vom Mischtier. */
 .bild {
-  display: flex;
-  justify-content: center;
-  font-size: 140px;
-  line-height: 1;
-  height: 160px;
+  aspect-ratio: 320 / 220;
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
 }
-.haelfte {
-  display: inline-block;
-  width: 0.5em;
-  overflow: hidden;
-}
-.kopf { text-align: left; }
-.koerper { direction: rtl; }
+.bild svg { width: 100%; height: 100%; display: block; overflow: visible; }
 
 .tier h2 { font-size: 2rem; margin: 12px 0 4px; }
 .rezept { color: var(--leise); font-size: 1.2rem; margin: 0; min-height: 1.5em; }
