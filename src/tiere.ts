@@ -5,12 +5,11 @@
 //          Beispiel: "Katzen" wie in "Katzenfisch".
 // artikel: der, die oder das.
 // bild:    Ein Emoji für die kleine Zeile unter dem Namen.
-// kopf:    Wie der Kopf aussieht (Form, Farbe, Schnauze und Extras wie Ohren oder Hörner).
-// koerper: Wie der Körper aussieht (Form, Farbe, Beine, Schwanz, Muster).
-//
-// Gemalt werden Kopf und Körper in bilder.ts.
+// plan:    Der Bauplan: wie groß das Tier ist, wie es sich bewegt, welche Farben und Markenzeichen es hat.
+//          Was jede Zahl bedeutet, steht in wesen.ts beim Bauplan.
+//          zeichen = alle Markenzeichen, ikonen = die, an denen man das Tier sofort erkennt.
 
-import type { KoerperArt, KopfArt } from "./bilder";
+import type { Bauplan } from "./wesen";
 
 export type Artikel = "der" | "die" | "das";
 
@@ -19,174 +18,338 @@ export interface Tier {
   vorne: string;
   artikel: Artikel;
   bild: string;
-  kopf: KopfArt;
-  koerper: KoerperArt;
+  plan: Bauplan;
 }
 
 export const tiere: Tier[] = [
   {
     name: "Wolf", vorne: "Wolfs", artikel: "der", bild: "🐺",
-    kopf: { form: "lang", farbe: "#9aa3ad", schnauze: "lang", schnauzeFarbe: "#c9ced4", extras: ["ohrenSpitz"] },
-    koerper: { form: "vierbeiner", farbe: "#9aa3ad", beine: 48, dicke: 34, schwanz: "buschig" },
+    plan: {
+      laenge: 150, dicke: 32, hoehe: 70, glocke: 0, hals: 30, halsWinkel: 35, kopf: 22, schnauze: 26, schnauzeDicke: 12,
+      schwanz: 50, schwanzDicke: 12, schwanzWinkel: 25, beinDicke: 8,
+      farbe: "#8e98a3", bauch: "#dde2e6", musterFarbe: "#5d6670",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["ohrenSpitz", "buschschwanz"], ikonen: ["ohrenSpitz", "buschschwanz"],
+    },
   },
   {
     name: "Wal", vorne: "Wal", artikel: "der", bild: "🐋",
-    kopf: { form: "fisch", farbe: "#4f7fb0", extras: ["fontaene"] },
-    koerper: { form: "fisch", farbe: "#4f7fb0", bauch: "#cfe2f2", rueckenflosse: "keine" },
+    plan: {
+      laenge: 230, dicke: 48, hoehe: 60, glocke: 0, hals: 0, halsWinkel: 0, kopf: 36, schnauze: 10, schnauzeDicke: 24,
+      schwanz: 60, schwanzDicke: 26, schwanzWinkel: 10, beinDicke: 10,
+      farbe: "#4f7fb0", bauch: "#d4e5f3", musterFarbe: "#34597f",
+      bewegung: "flossen", muster: "keins",
+      zeichen: ["fontaene", "schwanzflosse"], ikonen: ["fontaene", "schwanzflosse"],
+    },
   },
   {
     name: "Hund", vorne: "Hunde", artikel: "der", bild: "🐕",
-    kopf: { form: "lang", farbe: "#c98b4a", schnauze: "lang", extras: ["ohrenSchlapp"], extraFarbe: "#7a4b22" },
-    koerper: { form: "vierbeiner", farbe: "#c98b4a", beine: 44, dicke: 32, schwanz: "duenn" },
+    plan: {
+      laenge: 140, dicke: 30, hoehe: 62, glocke: 0, hals: 26, halsWinkel: 40, kopf: 22, schnauze: 22, schnauzeDicke: 12,
+      schwanz: 34, schwanzDicke: 6, schwanzWinkel: 50, beinDicke: 8,
+      farbe: "#c98b4a", bauch: "#f1d7b2", musterFarbe: "#7a4b22",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["ohrenSchlapp"], ikonen: ["ohrenSchlapp"],
+    },
   },
   {
     name: "Katze", vorne: "Katzen", artikel: "die", bild: "🐈",
-    kopf: { form: "rund", farbe: "#f0a63a", schnauze: "kurz", schnauzeFarbe: "#fde3b8", extras: ["ohrenSpitz", "schnurrhaare"] },
-    koerper: { form: "vierbeiner", farbe: "#f0a63a", beine: 40, dicke: 30, laenge: 66, schwanz: "duenn", muster: "streifen", musterFarbe: "#c7741c" },
+    plan: {
+      laenge: 130, dicke: 27, hoehe: 55, glocke: 0, hals: 18, halsWinkel: 40, kopf: 22, schnauze: 10, schnauzeDicke: 10,
+      schwanz: 60, schwanzDicke: 6, schwanzWinkel: 60, beinDicke: 7,
+      farbe: "#f0a63a", bauch: "#fde3b8", musterFarbe: "#c2681a",
+      bewegung: "beine", muster: "streifen",
+      zeichen: ["ohrenSpitz", "schnurrhaare"], ikonen: ["ohrenSpitz", "schnurrhaare"],
+    },
   },
   {
     name: "Hirsch", vorne: "Hirsch", artikel: "der", bild: "🦌",
-    kopf: { form: "lang", farbe: "#a8703c", schnauze: "lang", extras: ["ohrenSeite", "geweih"] },
-    koerper: { form: "vierbeiner", farbe: "#a8703c", beine: 62, dicke: 32, schwanz: "kurz" },
+    plan: {
+      laenge: 150, dicke: 34, hoehe: 95, glocke: 0.1, hals: 58, halsWinkel: 58, kopf: 22, schnauze: 22, schnauzeDicke: 11,
+      schwanz: 14, schwanzDicke: 7, schwanzWinkel: 45, beinDicke: 8,
+      farbe: "#b07a45", bauch: "#f0dcbc", musterFarbe: "#6b4424",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["geweih", "ohrenLang", "hufe"], ikonen: ["geweih"],
+    },
   },
   {
     name: "Schlange", vorne: "Schlangen", artikel: "die", bild: "🐍",
-    kopf: { form: "klein", farbe: "#5bab4c", schnauze: "keine", extras: ["zunge"] },
-    koerper: { form: "schlange", farbe: "#5bab4c", zweiteFarbe: "#2f6e2a" },
+    plan: {
+      laenge: 200, dicke: 16, hoehe: 0, glocke: 0, hals: 36, halsWinkel: 70, kopf: 16, schnauze: 6, schnauzeDicke: 9,
+      schwanz: 0, schwanzDicke: 0, schwanzWinkel: 0, beinDicke: 4,
+      farbe: "#5bab4c", bauch: "#c9e6a0", musterFarbe: "#2f6e2a",
+      bewegung: "kriechen", muster: "streifen",
+      zeichen: ["zunge", "kriechen"], ikonen: ["zunge", "kriechen"],
+    },
   },
   {
     name: "Emu", vorne: "Emu", artikel: "der", bild: "🦤",
-    kopf: { form: "klein", farbe: "#7a7f86", schnauze: "schnabel" },
-    koerper: { form: "vogel", farbe: "#6e5a48", fluegel: "#54443a", gross: true },
+    plan: {
+      laenge: 110, dicke: 38, hoehe: 110, glocke: 0.2, hals: 70, halsWinkel: 75, kopf: 15, schnauze: 0, schnauzeDicke: 0,
+      schwanz: 16, schwanzDicke: 14, schwanzWinkel: 30, beinDicke: 6,
+      farbe: "#6e5a48", bauch: "#8d7a68", musterFarbe: "#4a3c30", kopfFarbe: "#7f8fa0",
+      bewegung: "zweibeine", muster: "keins",
+      zeichen: ["schnabel", "federfluegel"], ikonen: ["schnabel"],
+    },
   },
   {
     name: "Nacktmull", vorne: "Nacktmull", artikel: "der", bild: "🐀",
-    kopf: { form: "rund", farbe: "#f2b8b0", schnauze: "kurz", extras: ["zaehne"] },
-    koerper: { form: "vierbeiner", farbe: "#f2b8b0", beine: 18, dicke: 30, laenge: 80, schwanz: "duenn" },
+    plan: {
+      laenge: 150, dicke: 26, hoehe: 16, glocke: 0, hals: 0, halsWinkel: 0, kopf: 22, schnauze: 10, schnauzeDicke: 12,
+      schwanz: 40, schwanzDicke: 5, schwanzWinkel: 0, beinDicke: 7,
+      farbe: "#f2b8b0", bauch: "#f7cfc8", musterFarbe: "#d98f86",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["nagezaehne", "nacktehaut"], ikonen: ["nagezaehne", "nacktehaut"],
+    },
   },
   {
     name: "Igel", vorne: "Igel", artikel: "der", bild: "🦔",
-    kopf: { form: "klein", farbe: "#d9b28a", schnauze: "spitz", extras: ["stacheln"], extraFarbe: "#6b4a2e" },
-    koerper: { form: "vierbeiner", farbe: "#d9b28a", beine: 18, dicke: 36, laenge: 62, schwanz: "keiner", muster: "stacheln", musterFarbe: "#6b4a2e" },
+    plan: {
+      laenge: 120, dicke: 34, hoehe: 14, glocke: 0.25, hals: 0, halsWinkel: 0, kopf: 18, schnauze: 18, schnauzeDicke: 7,
+      schwanz: 6, schwanzDicke: 4, schwanzWinkel: 0, beinDicke: 6,
+      farbe: "#d9b28a", bauch: "#ecd5b8", musterFarbe: "#5e4128",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["stacheln"], ikonen: ["stacheln"],
+    },
   },
   {
     name: "Krokodil", vorne: "Krokodil", artikel: "das", bild: "🐊",
-    kopf: { form: "flach", farbe: "#4f8a3c", extras: ["zaehne"] },
-    koerper: { form: "vierbeiner", farbe: "#4f8a3c", beine: 16, dicke: 24, laenge: 82, schwanz: "lang", muster: "zacken", musterFarbe: "#3a6b2c" },
+    plan: {
+      laenge: 190, dicke: 24, hoehe: 14, glocke: 0, hals: 0, halsWinkel: 0, kopf: 22, schnauze: 50, schnauzeDicke: 10,
+      schwanz: 110, schwanzDicke: 22, schwanzWinkel: 0, beinDicke: 9,
+      farbe: "#4f8a3c", bauch: "#c6d98e", musterFarbe: "#355f28",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["rueckenzacken", "zaehne"], ikonen: ["rueckenzacken", "zaehne"],
+    },
   },
   {
     name: "Schmetterling", vorne: "Schmetterlings", artikel: "der", bild: "🦋",
-    kopf: { form: "klein", farbe: "#3a3040", schnauze: "keine", extras: ["fuehler"] },
-    koerper: { form: "schmetterling", farbe: "#f2774b", zweiteFarbe: "#ffc94d" },
+    plan: {
+      laenge: 90, dicke: 10, hoehe: 120, glocke: 0, hals: 8, halsWinkel: 0, kopf: 12, schnauze: 0, schnauzeDicke: 0,
+      schwanz: 10, schwanzDicke: 5, schwanzWinkel: 0, beinDicke: 3,
+      farbe: "#3a3040", bauch: "#5a4c62", musterFarbe: "#f2774b",
+      bewegung: "schweben", muster: "keins",
+      zeichen: ["falterfluegel", "fuehler"], ikonen: ["falterfluegel", "fuehler"],
+    },
   },
   {
     name: "Schildkröte", vorne: "Schildkröten", artikel: "die", bild: "🐢",
-    kopf: { form: "klein", farbe: "#8cbf5f", schnauze: "keine" },
-    koerper: { form: "schildkroete", farbe: "#8cbf5f", zweiteFarbe: "#7a5a32" },
+    plan: {
+      laenge: 140, dicke: 30, hoehe: 14, glocke: 0.4, hals: 26, halsWinkel: 25, kopf: 16, schnauze: 6, schnauzeDicke: 9,
+      schwanz: 12, schwanzDicke: 6, schwanzWinkel: 0, beinDicke: 9,
+      farbe: "#8cbf5f", bauch: "#c7e0a6", musterFarbe: "#7a5a32",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["panzer"], ikonen: ["panzer"],
+    },
   },
   {
     name: "Qualle", vorne: "Quallen", artikel: "die", bild: "🪼",
-    kopf: { form: "glocke", farbe: "#e7a6e0", schnauze: "keine" },
-    koerper: { form: "qualle", farbe: "#e7a6e0", zweiteFarbe: "#c46fbd" },
+    plan: {
+      laenge: 130, dicke: 42, hoehe: 110, glocke: 1, hals: 0, halsWinkel: 0, kopf: 24, schnauze: 0, schnauzeDicke: 0,
+      schwanz: 0, schwanzDicke: 0, schwanzWinkel: 0, beinDicke: 8,
+      farbe: "#ee8fd6", bauch: "#fcd6f1", musterFarbe: "#b85aa8",
+      bewegung: "faeden", muster: "keins",
+      zeichen: ["durchsichtig", "glocke", "faeden"], ikonen: ["durchsichtig", "glocke", "faeden"],
+    },
   },
   {
     name: "Wildschwein", vorne: "Wildschwein", artikel: "das", bild: "🐗",
-    kopf: { form: "lang", farbe: "#6a4a33", schnauze: "scheibe", schnauzeFarbe: "#b88866", extras: ["ohrenSpitz", "hauer"] },
-    koerper: { form: "vierbeiner", farbe: "#6a4a33", beine: 30, dicke: 38, schwanz: "kringel", muster: "zacken", musterFarbe: "#4a3322" },
+    plan: {
+      laenge: 150, dicke: 38, hoehe: 40, glocke: 0, hals: 0, halsWinkel: 0, kopf: 26, schnauze: 26, schnauzeDicke: 15,
+      schwanz: 14, schwanzDicke: 4, schwanzWinkel: 0, beinDicke: 8,
+      farbe: "#6a4a33", bauch: "#8a6a50", musterFarbe: "#2e1e12",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["hauer", "ruesselscheibe", "borsten", "ohrenSpitz", "ringelschwanz"], ikonen: ["hauer", "borsten"],
+    },
   },
   {
     name: "Erdmännchen", vorne: "Erdmännchen", artikel: "das", bild: "🦦",
-    kopf: { form: "klein", farbe: "#d8b47c", schnauze: "spitz", extras: ["ohrenRund", "augenflecken"], extraFarbe: "#5a4026" },
-    koerper: { form: "vierbeiner", farbe: "#d8b47c", beine: 34, dicke: 24, laenge: 58, schwanz: "duenn", muster: "streifen", musterFarbe: "#b08a52" },
+    plan: {
+      laenge: 100, dicke: 22, hoehe: 40, glocke: 0, hals: 34, halsWinkel: 70, kopf: 18, schnauze: 14, schnauzeDicke: 8,
+      schwanz: 50, schwanzDicke: 5, schwanzWinkel: -20, beinDicke: 6,
+      farbe: "#d8b47c", bauch: "#f0dcb6", musterFarbe: "#4a3420",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["augenflecken", "ohrenRund"], ikonen: ["augenflecken"],
+    },
   },
   {
     name: "Zebra", vorne: "Zebra", artikel: "das", bild: "🦓",
-    kopf: { form: "lang", farbe: "#f7f7f2", schnauze: "lang", schnauzeFarbe: "#3a3a3a", extras: ["ohrenSpitz", "maehne", "streifen"] },
-    koerper: { form: "vierbeiner", farbe: "#f7f7f2", beine: 64, dicke: 32, schwanz: "quaste", muster: "streifen" },
+    plan: {
+      laenge: 150, dicke: 36, hoehe: 85, glocke: 0.05, hals: 50, halsWinkel: 50, kopf: 22, schnauze: 28, schnauzeDicke: 13,
+      schwanz: 32, schwanzDicke: 6, schwanzWinkel: -55, beinDicke: 9,
+      farbe: "#f6f4ee", bauch: "#f6f4ee", musterFarbe: "#26231f",
+      bewegung: "beine", muster: "streifen",
+      zeichen: ["maehne", "ohrenSpitz", "quaste", "hufe", "streifen"], ikonen: ["streifen", "maehne"],
+    },
   },
   {
     name: "Kuh", vorne: "Kuh", artikel: "die", bild: "🐄",
-    kopf: { form: "lang", farbe: "#fbfaf5", schnauze: "lang", schnauzeFarbe: "#f4b6b6", extras: ["ohrenSeite", "hoerner"] },
-    koerper: { form: "vierbeiner", farbe: "#fbfaf5", beine: 50, dicke: 40, laenge: 78, schwanz: "quaste", muster: "flecken" },
+    plan: {
+      laenge: 170, dicke: 42, hoehe: 58, glocke: 0, hals: 22, halsWinkel: 30, kopf: 26, schnauze: 22, schnauzeDicke: 16,
+      schwanz: 40, schwanzDicke: 5, schwanzWinkel: -60, beinDicke: 10,
+      farbe: "#fbfaf5", bauch: "#fbfaf5", musterFarbe: "#2a2a2a",
+      bewegung: "beine", muster: "flecken",
+      zeichen: ["hoerner", "ohrenLang", "quaste", "hufe", "flecken"], ikonen: ["flecken", "hoerner"],
+    },
   },
   {
     name: "Schaf", vorne: "Schaf", artikel: "das", bild: "🐑",
-    kopf: { form: "lang", farbe: "#3f3a36", schnauze: "lang", extras: ["wolle", "ohrenSeite"], extraFarbe: "#f4efe2" },
-    koerper: { form: "vierbeiner", farbe: "#f4efe2", beinFarbe: "#3f3a36", beine: 40, dicke: 34, schwanz: "kurz", muster: "wolle" },
+    plan: {
+      laenge: 140, dicke: 36, hoehe: 50, glocke: 0.1, hals: 14, halsWinkel: 30, kopf: 20, schnauze: 16, schnauzeDicke: 11,
+      schwanz: 10, schwanzDicke: 6, schwanzWinkel: 0, beinDicke: 6,
+      farbe: "#f4efe2", bauch: "#fffaf0", musterFarbe: "#3f3a36", kopfFarbe: "#3f3a36", beinFarbe: "#3f3a36",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["wolle", "ohrenLang"], ikonen: ["wolle"],
+    },
   },
   {
     name: "Ziege", vorne: "Ziegen", artikel: "die", bild: "🐐",
-    kopf: { form: "lang", farbe: "#d9c3a0", schnauze: "lang", extras: ["ohrenSeite", "hoerner", "bart"], extraFarbe: "#8a7356" },
-    koerper: { form: "vierbeiner", farbe: "#d9c3a0", beine: 52, dicke: 30, schwanz: "kurz" },
+    plan: {
+      laenge: 140, dicke: 30, hoehe: 66, glocke: 0, hals: 30, halsWinkel: 45, kopf: 20, schnauze: 22, schnauzeDicke: 10,
+      schwanz: 12, schwanzDicke: 6, schwanzWinkel: 50, beinDicke: 7,
+      farbe: "#d9c3a0", bauch: "#efe3cc", musterFarbe: "#8a7356",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["hoerner", "bart", "ohrenLang", "hufe"], ikonen: ["bart", "hoerner"],
+    },
   },
   {
     name: "Robbe", vorne: "Robben", artikel: "die", bild: "🦭",
-    kopf: { form: "rund", farbe: "#8b8f96", schnauze: "kurz", schnauzeFarbe: "#b4b8be", extras: ["schnurrhaare"] },
-    koerper: { form: "robbe", farbe: "#8b8f96", zweiteFarbe: "#6e7279" },
+    plan: {
+      laenge: 170, dicke: 34, hoehe: 8, glocke: 0.15, hals: 18, halsWinkel: 40, kopf: 24, schnauze: 10, schnauzeDicke: 12,
+      schwanz: 30, schwanzDicke: 14, schwanzWinkel: 10, beinDicke: 8,
+      farbe: "#8b8f96", bauch: "#b9bdc3", musterFarbe: "#5f6369",
+      bewegung: "flossen", muster: "keins",
+      zeichen: ["schnurrhaare", "schwanzflosse"], ikonen: ["schnurrhaare"],
+    },
   },
   {
     name: "Rochen", vorne: "Rochen", artikel: "der", bild: "🐟",
-    kopf: { form: "fisch", farbe: "#8a9fb0" },
-    koerper: { form: "rochen", farbe: "#8a9fb0", zweiteFarbe: "#5f7486" },
+    plan: {
+      laenge: 160, dicke: 16, hoehe: 70, glocke: 0, hals: 0, halsWinkel: 0, kopf: 18, schnauze: 6, schnauzeDicke: 6,
+      schwanz: 110, schwanzDicke: 4, schwanzWinkel: 5, beinDicke: 4,
+      farbe: "#8a9fb0", bauch: "#dfe8ee", musterFarbe: "#5f7486",
+      bewegung: "flossen", muster: "keins",
+      zeichen: ["rochenfluegel"], ikonen: ["rochenfluegel"],
+    },
   },
   {
     name: "Delfin", vorne: "Delfin", artikel: "der", bild: "🐬",
-    kopf: { form: "fisch", farbe: "#6fa8d6", schnauze: "lang" },
-    koerper: { form: "fisch", farbe: "#6fa8d6", bauch: "#e3f0fa", rueckenflosse: "rund" },
+    plan: {
+      laenge: 190, dicke: 32, hoehe: 70, glocke: 0, hals: 0, halsWinkel: 0, kopf: 26, schnauze: 34, schnauzeDicke: 9,
+      schwanz: 46, schwanzDicke: 16, schwanzWinkel: 12, beinDicke: 8,
+      farbe: "#6fa8d6", bauch: "#e3f0fa", musterFarbe: "#3e78a8",
+      bewegung: "flossen", muster: "keins",
+      zeichen: ["rueckenflosse", "schwanzflosse"], ikonen: ["rueckenflosse", "schwanzflosse"],
+    },
   },
   {
     name: "Orca", vorne: "Orca", artikel: "der", bild: "🐳",
-    kopf: { form: "fisch", farbe: "#23252b", extras: ["augenmaske"] },
-    koerper: { form: "fisch", farbe: "#23252b", bauch: "#f7f7f7", rueckenflosse: "hoch" },
+    plan: {
+      laenge: 210, dicke: 42, hoehe: 65, glocke: 0, hals: 0, halsWinkel: 0, kopf: 32, schnauze: 8, schnauzeDicke: 20,
+      schwanz: 50, schwanzDicke: 20, schwanzWinkel: 10, beinDicke: 9,
+      farbe: "#23252b", bauch: "#f7f7f7", musterFarbe: "#f7f7f7",
+      bewegung: "flossen", muster: "keins",
+      zeichen: ["augenmaske", "finne", "schwanzflosse"], ikonen: ["augenmaske", "finne"],
+    },
   },
   {
     name: "Panda", vorne: "Panda", artikel: "der", bild: "🐼",
-    kopf: { form: "rund", farbe: "#fbfbf8", schnauze: "kurz", extras: ["ohrenRund", "augenflecken"], extraFarbe: "#2a2a2a" },
-    koerper: { form: "vierbeiner", farbe: "#fbfbf8", beinFarbe: "#2a2a2a", beine: 36, dicke: 40, laenge: 70, schwanz: "kurz" },
+    plan: {
+      laenge: 150, dicke: 40, hoehe: 40, glocke: 0.1, hals: 10, halsWinkel: 30, kopf: 26, schnauze: 10, schnauzeDicke: 12,
+      schwanz: 8, schwanzDicke: 6, schwanzWinkel: 0, beinDicke: 12,
+      farbe: "#fbfbf8", bauch: "#fbfbf8", musterFarbe: "#2a2a2a", beinFarbe: "#2a2a2a",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["augenflecken", "ohrenRund"], ikonen: ["augenflecken", "ohrenRund"],
+    },
   },
   {
     name: "Gorilla", vorne: "Gorilla", artikel: "der", bild: "🦍",
-    kopf: { form: "rund", farbe: "#3b3a3d", schnauze: "kurz", schnauzeFarbe: "#77737a" },
-    koerper: { form: "vierbeiner", farbe: "#3b3a3d", beine: 46, dicke: 42, laenge: 66, schwanz: "keiner" },
+    plan: {
+      laenge: 140, dicke: 44, hoehe: 50, glocke: 0.25, hals: 8, halsWinkel: 20, kopf: 26, schnauze: 8, schnauzeDicke: 14,
+      schwanz: 0, schwanzDicke: 0, schwanzWinkel: 0, beinDicke: 13,
+      farbe: "#3b3a3d", bauch: "#55535a", musterFarbe: "#8a8890", kopfFarbe: "#4d4a50",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["starkeArme"], ikonen: ["starkeArme"],
+    },
   },
   {
     name: "Tiger", vorne: "Tiger", artikel: "der", bild: "🐅",
-    kopf: { form: "rund", farbe: "#ee8a2a", schnauze: "kurz", schnauzeFarbe: "#fff3e0", extras: ["ohrenRund", "streifen", "schnurrhaare"] },
-    koerper: { form: "vierbeiner", farbe: "#ee8a2a", beine: 46, dicke: 34, laenge: 80, schwanz: "duenn", muster: "streifen" },
+    plan: {
+      laenge: 180, dicke: 32, hoehe: 60, glocke: 0, hals: 14, halsWinkel: 25, kopf: 26, schnauze: 12, schnauzeDicke: 13,
+      schwanz: 80, schwanzDicke: 8, schwanzWinkel: 20, beinDicke: 10,
+      farbe: "#ee8a2a", bauch: "#fff3e0", musterFarbe: "#2a1a10",
+      bewegung: "beine", muster: "streifen",
+      zeichen: ["schnurrhaare", "ohrenRund", "streifen", "tatzen"], ikonen: ["streifen"],
+    },
   },
   {
     name: "Vogel", vorne: "Vogel", artikel: "der", bild: "🐦",
-    kopf: { form: "klein", farbe: "#4aa3df", schnauze: "schnabel" },
-    koerper: { form: "vogel", farbe: "#4aa3df", fluegel: "#2f78ad" },
+    plan: {
+      laenge: 80, dicke: 28, hoehe: 46, glocke: 0.1, hals: 10, halsWinkel: 40, kopf: 18, schnauze: 0, schnauzeDicke: 0,
+      schwanz: 30, schwanzDicke: 12, schwanzWinkel: 20, beinDicke: 5,
+      farbe: "#4aa3df", bauch: "#d6ecfa", musterFarbe: "#2f78ad",
+      bewegung: "zweibeine", muster: "keins",
+      zeichen: ["schnabel", "federfluegel", "schwanzfedern"], ikonen: ["schnabel", "federfluegel"],
+    },
   },
   {
     name: "Papagei", vorne: "Papageien", artikel: "der", bild: "🦜",
-    kopf: { form: "rund", farbe: "#e2382f", schnauze: "hakenschnabel" },
-    koerper: { form: "vogel", farbe: "#e2382f", fluegel: "#2f8fd8", schwanzFarbe: "#f4d03f" },
+    plan: {
+      laenge: 90, dicke: 30, hoehe: 50, glocke: 0.1, hals: 12, halsWinkel: 45, kopf: 22, schnauze: 0, schnauzeDicke: 0,
+      schwanz: 60, schwanzDicke: 10, schwanzWinkel: -30, beinDicke: 5,
+      farbe: "#e2382f", bauch: "#f6b04a", musterFarbe: "#2f8fd8",
+      bewegung: "zweibeine", muster: "keins",
+      zeichen: ["hakenschnabel", "federfluegel", "schwanzfedern"], ikonen: ["hakenschnabel", "schwanzfedern"],
+    },
   },
   {
     name: "Hai", vorne: "Hai", artikel: "der", bild: "🦈",
-    kopf: { form: "fisch", farbe: "#8796a3", extras: ["zaehne"] },
-    koerper: { form: "fisch", farbe: "#8796a3", bauch: "#eef1f4", rueckenflosse: "spitz" },
+    plan: {
+      laenge: 190, dicke: 36, hoehe: 70, glocke: 0, hals: 0, halsWinkel: 0, kopf: 30, schnauze: 26, schnauzeDicke: 18,
+      schwanz: 46, schwanzDicke: 20, schwanzWinkel: 8, beinDicke: 10,
+      farbe: "#7d8fa0", bauch: "#eef2f5", musterFarbe: "#4c5b68",
+      bewegung: "flossen", muster: "keins",
+      zeichen: ["rueckenflosse", "schwanzflosse", "zaehne", "kiemen"], ikonen: ["rueckenflosse", "zaehne"],
+    },
   },
   {
     name: "Nashorn", vorne: "Nashorn", artikel: "das", bild: "🦏",
-    kopf: { form: "lang", farbe: "#9b9a95", schnauze: "lang", extras: ["ohrenSpitz", "horn"] },
-    koerper: { form: "vierbeiner", farbe: "#9b9a95", beine: 40, dicke: 44, laenge: 84, schwanz: "kurz" },
+    plan: {
+      laenge: 190, dicke: 46, hoehe: 48, glocke: 0.1, hals: 10, halsWinkel: 20, kopf: 30, schnauze: 30, schnauzeDicke: 20,
+      schwanz: 16, schwanzDicke: 5, schwanzWinkel: -40, beinDicke: 13,
+      farbe: "#9b9a95", bauch: "#b8b7b2", musterFarbe: "#6e6d68",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["horn", "ohrenSpitz"], ikonen: ["horn"],
+    },
   },
   {
     name: "Bär", vorne: "Bären", artikel: "der", bild: "🐻",
-    kopf: { form: "rund", farbe: "#8a5a34", schnauze: "kurz", schnauzeFarbe: "#c49a6c", extras: ["ohrenRund"] },
-    koerper: { form: "vierbeiner", farbe: "#8a5a34", beine: 40, dicke: 42, laenge: 76, schwanz: "kurz" },
+    plan: {
+      laenge: 170, dicke: 44, hoehe: 50, glocke: 0.15, hals: 12, halsWinkel: 25, kopf: 28, schnauze: 14, schnauzeDicke: 14,
+      schwanz: 8, schwanzDicke: 6, schwanzWinkel: 0, beinDicke: 13,
+      farbe: "#8a5a34", bauch: "#a8764c", musterFarbe: "#5a3a20",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["ohrenRund", "tatzen"], ikonen: ["ohrenRund", "tatzen"],
+    },
   },
   {
     name: "Tapir", vorne: "Tapir", artikel: "der", bild: "🐖",
-    kopf: { form: "lang", farbe: "#4b4650", schnauze: "ruessel", extras: ["ohrenRund"] },
-    koerper: { form: "vierbeiner", farbe: "#4b4650", beine: 40, dicke: 38, laenge: 76, schwanz: "kurz" },
+    plan: {
+      laenge: 160, dicke: 38, hoehe: 50, glocke: 0, hals: 8, halsWinkel: 20, kopf: 24, schnauze: 16, schnauzeDicke: 12,
+      schwanz: 8, schwanzDicke: 5, schwanzWinkel: 0, beinDicke: 9,
+      farbe: "#4b4650", bauch: "#d9d6dd", musterFarbe: "#d9d6dd",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["ruessel", "ohrenRund"], ikonen: ["ruessel"],
+    },
   },
   {
     name: "Garnele", vorne: "Garnelen", artikel: "die", bild: "🦐",
-    kopf: { form: "klein", farbe: "#f28a5c", schnauze: "spitz", extras: ["fuehler"] },
-    koerper: { form: "garnele", farbe: "#f28a5c", zweiteFarbe: "#e0663a" },
+    plan: {
+      laenge: 120, dicke: 18, hoehe: 40, glocke: 0, hals: 0, halsWinkel: 0, kopf: 16, schnauze: 14, schnauzeDicke: 6,
+      schwanz: 50, schwanzDicke: 12, schwanzWinkel: -15, beinDicke: 3,
+      farbe: "#f28a5c", bauch: "#f8b896", musterFarbe: "#c9532a",
+      bewegung: "beinchen", muster: "keins",
+      zeichen: ["segmente", "fuehler", "schwanzflosse"], ikonen: ["segmente", "fuehler"],
+    },
   },
 ];

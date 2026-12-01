@@ -1,7 +1,6 @@
 // Verbindet den Würfel-Knopf mit dem Tier-Mixer und zeigt das neue Tier an.
 
-import { tierMalen } from "./bilder";
-import { mischen, zweiTiere } from "./mixer";
+import { tiereMischen, zweiTiere } from "./mixer";
 import { tiere } from "./tiere";
 
 function finde(id: string): HTMLElement {
@@ -18,9 +17,9 @@ const rezept = finde("rezept");
 
 function wuerfeln(): void {
   const [erstes, zweites] = zweiTiere(tiere);
-  const neu = mischen(erstes, zweites);
+  const neu = tiereMischen(erstes, zweites, Math.random() * 1e9);
 
-  bild.innerHTML = tierMalen(neu.kopf.kopf, neu.koerper.koerper);
+  bild.innerHTML = neu.bild;
   name.textContent = `${neu.artikel} ${neu.name}`;
   rezept.textContent = `${erstes.bild} ${erstes.name} + ${zweites.bild} ${zweites.name}`;
 

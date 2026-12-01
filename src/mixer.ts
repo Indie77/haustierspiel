@@ -1,12 +1,14 @@
 // Der Tier-Mixer: nimmt zwei Tiere und macht daraus ein neues.
 
 import type { Artikel, Tier } from "./tiere";
+import { mischen, wesenMalen, zufall } from "./wesen";
 
 export interface Mischtier {
   name: string;
   artikel: Artikel;
-  kopf: Tier;
-  koerper: Tier;
+  erstes: Tier;
+  zweites: Tier;
+  bild: string; // das gemalte Tier als SVG
 }
 
 // Sucht ein zufälliges Tier aus der Liste aus.
@@ -26,14 +28,17 @@ export function zweiTiere(liste: Tier[]): [Tier, Tier] {
 }
 
 // Macht aus zwei Tieren ein Mischtier.
-// Das erste Tier gibt den Kopf und den Anfang vom Namen,
-// das zweite Tier gibt den Körper, das Ende vom Namen und den Artikel.
-// Beispiel: Katze + Fisch = die Katzen + fisch = der Katzenfisch.
-export function mischen(kopf: Tier, koerper: Tier): Mischtier {
+// Der Name: der Anfang kommt vom ersten Tier, das Ende und der Artikel vom zweiten.
+// Beispiel: Katze + Hai = die Katzen + hai = der Katzenhai.
+// Das Bild: beide Baupläne werden gemischt (siehe wesen.ts). Die Zahl "wurf" sorgt dafür,
+// dass dieselben zwei Tiere bei jedem Wurf ein bisschen anders aussehen.
+export function tiereMischen(erstes: Tier, zweites: Tier, wurf: number): Mischtier {
+  const mischung = mischen(erstes.plan, zweites.plan, zufall(wurf));
   return {
-    name: kopf.vorne + koerper.name.toLowerCase(),
-    artikel: koerper.artikel,
-    kopf,
-    koerper,
+    name: erstes.vorne + zweites.name.toLowerCase(),
+    artikel: zweites.artikel,
+    erstes,
+    zweites,
+    bild: wesenMalen(mischung),
   };
 }
