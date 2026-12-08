@@ -26,9 +26,34 @@ Die Werte passen zu den vier Sachen aus Version 1 (siehe [tiere.md](tiere.md)): 
 | Wildschwein 🐗 | 1 | 5 | 5 | 1 | 12 ✅ |
 | Eisbär 🐻‍❄️ | 1 | 7 | 3 | 1 | 12 ✅ |
 
-Die übrigen 27 Tiere kommen noch.
+## Hier fehlen noch die Punkte (27 Tiere)
 
-## Noch offen
-
-- **Zebra:** Vorgelesen wurde „5 hungrig, 5 lieb, 3 hungrig, 2 dreckig, 2 verspielt“. Eingetragen ist lieb 5 und hungrig 3,
-  weil das genau 12 ergibt. Stimmt das?
+| Tier | 💛 Lieb | 🍖 Hungrig | 🟤 Dreckig | ⚽ Verspielt | Summe |
+|---|---|---|---|---|---|
+| Wolf 🐺 | | | | | |
+| Hirsch 🦌 | | | | | |
+| Schlange 🐍 | | | | | |
+| Emu | | | | | |
+| Nacktmull | | | | | |
+| Igel 🦔 | | | | | |
+| Krokodil 🐊 | | | | | |
+| Schmetterling 🦋 | | | | | |
+| Schildkröte 🐢 | | | | | |
+| Qualle 🪼 | | | | | |
+| Erdmännchen | | | | | |
+| Kuh 🐮 | | | | | |
+| Schaf 🐑 | | | | | |
+| Ziege 🐐 | | | | | |
+| Robbe 🦭 | | | | | |
+| Rochen | | | | | |
+| Delfin 🐬 | | | | | |
+| Orca | | | | | |
+| Panda 🐼 | | | | | |
+| Gorilla 🦍 | | | | | |
+| Papagei 🦜 | | | | | |
+| Hai 🦈 | | | | | |
+| Nashorn 🦏 | | | | | |
+| Bär 🐻 | | | | | |
+| Tapir | | | | | |
+| Garnele 🦐 | | | | | |
+| Elefant 🐘 | | | | | |
