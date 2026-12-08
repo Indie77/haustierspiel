@@ -20,9 +20,10 @@ Diese Tiere wollen wir benutzen. Die Kinder haben die Liste zusammen gemacht, un
 | 14 | Wildschwein 🐗 | | 31 | Bär 🐻 |
 | 15 | Erdmännchen | | 32 | Tapir |
 | 16 | Zebra 🦓 | | 33 | Garnele 🦐 |
-| 17 | Kuh 🐮 | | | |
+| 17 | Kuh 🐮 | | 34 | Eisbär 🐻‍❄️ |
+| | | | 35 | Elefant 🐘 |
 
-Das sind **33 Tiere**.
+Das sind **35 Tiere**. Eisbär und Elefant kamen am 8. Dezember dazu.
 
 ## Noch offen
 

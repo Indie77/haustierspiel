@@ -352,4 +352,24 @@ export const tiere: Tier[] = [
       zeichen: ["segmente", "fuehler", "schwanzflosse"], ikonen: ["segmente", "fuehler"],
     },
   },
+  {
+    name: "Eisbär", vorne: "Eisbären", artikel: "der", bild: "🐻‍❄️",
+    plan: {
+      laenge: 180, dicke: 42, hoehe: 54, glocke: 0.1, hals: 22, halsWinkel: 25, kopf: 25, schnauze: 20, schnauzeDicke: 13,
+      schwanz: 8, schwanzDicke: 6, schwanzWinkel: 0, beinDicke: 13,
+      farbe: "#f4f1e8", bauch: "#e4dfd0", musterFarbe: "#2a2a2a",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["ohrenRund", "tatzen"], ikonen: ["ohrenRund", "tatzen"],
+    },
+  },
+  {
+    name: "Elefant", vorne: "Elefanten", artikel: "der", bild: "🐘",
+    plan: {
+      laenge: 200, dicke: 54, hoehe: 70, glocke: 0.15, hals: 8, halsWinkel: 20, kopf: 34, schnauze: 0, schnauzeDicke: 0,
+      schwanz: 30, schwanzDicke: 5, schwanzWinkel: -60, beinDicke: 17,
+      farbe: "#9aa0a8", bauch: "#b4b9c0", musterFarbe: "#2a2a2a",
+      bewegung: "beine", muster: "keins",
+      zeichen: ["elefantenruessel", "elefantenohren", "stosszaehne", "quaste"], ikonen: ["elefantenruessel", "elefantenohren", "stosszaehne"],
+    },
+  },
 ];

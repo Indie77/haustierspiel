@@ -19,10 +19,10 @@ export type Muster = "keins" | "streifen" | "flecken";
 // Alle Markenzeichen, die ein Tier haben kann.
 export type Zeichen =
   // Ohren
-  | "ohrenSpitz" | "ohrenRund" | "ohrenLang" | "ohrenSchlapp"
+  | "ohrenSpitz" | "ohrenRund" | "ohrenLang" | "ohrenSchlapp" | "elefantenohren"
   // Kopf
-  | "geweih" | "hoerner" | "horn" | "schnabel" | "hakenschnabel" | "ruessel" | "ruesselscheibe" | "fuehler"
-  | "zaehne" | "nagezaehne" | "hauer" | "schnurrhaare" | "zunge" | "bart" | "augenflecken" | "augenmaske" | "fontaene"
+  | "geweih" | "hoerner" | "horn" | "schnabel" | "hakenschnabel" | "ruessel" | "ruesselscheibe" | "elefantenruessel" | "fuehler"
+  | "zaehne" | "nagezaehne" | "hauer" | "stosszaehne" | "schnurrhaare" | "zunge" | "bart" | "augenflecken" | "augenmaske" | "fontaene"
   | "kiemen" | "maehne"
   // Rücken
   | "rueckenflosse" | "finne" | "panzer" | "stacheln" | "wolle" | "rueckenzacken" | "borsten"
@@ -101,10 +101,11 @@ const ZAHLEN = [
 
 // Markenzeichen, die denselben Platz brauchen. Von jeder Gruppe bekommt das neue Tier höchstens eins.
 const GLEICHER_PLATZ: Zeichen[][] = [
-  ["ohrenSpitz", "ohrenRund", "ohrenLang", "ohrenSchlapp"],
+  ["ohrenSpitz", "ohrenRund", "ohrenLang", "ohrenSchlapp", "elefantenohren"],
   ["geweih", "hoerner"],
-  ["schnabel", "hakenschnabel", "ruessel", "ruesselscheibe"],
+  ["schnabel", "hakenschnabel", "ruessel", "ruesselscheibe", "elefantenruessel"],
   ["zaehne", "nagezaehne"],
+  ["hauer", "stosszaehne"],
   ["panzer", "stacheln", "wolle", "rueckenzacken"],
   ["rueckenflosse", "finne"],
   ["federfluegel", "falterfluegel", "rochenfluegel"],
@@ -315,12 +316,21 @@ export function wesenMalen(m: Mischung): string {
   if (hat("ruesselscheibe") && schnauze > 4) {
     kopfTeile.push(`<ellipse cx="${zahl(schnauzeSpitze[0])}" cy="${zahl(schnauzeSpitze[1])}" rx="${zahl(p.schnauzeDicke * 0.45)}" ry="${zahl(p.schnauzeDicke * 0.9)}"/>`);
   }
+  // Der Elefantenrüssel hängt von vorne am Kopf bis fast zum Boden und rollt sich unten ein.
+  if (hat("elefantenruessel")) {
+    const a: P = [kopfMitte[0] + k * 0.7, kopfMitte[1] + k * 0.1];
+    const b: P = [kopfMitte[0] + k * 1.35, kopfMitte[1] + k * 0.9];
+    const c: P = [kopfMitte[0] + k * 1.3, Math.min(BODEN - 14, kopfMitte[1] + k * 2.4)];
+    const d: P = [c[0] + k * 0.35, c[1] - k * 0.15];
+    kopfTeile.push(rohr(a, b, k * 0.45, k * 0.32, -4), rohr(b, c, k * 0.32, k * 0.2, -4), rohr(c, d, k * 0.2, k * 0.14, 3));
+  }
   // Ohren
   const ohren: string[] = [];
   if (hat("ohrenSpitz")) ohren.push(weich([[kopfMitte[0] - k * 0.6, kopfMitte[1] - k * 0.45], [kopfMitte[0] - k * 0.62, kopfMitte[1] - k * 1.75], [kopfMitte[0] - k * 0.05, kopfMitte[1] - k * 0.7]]));
   if (hat("ohrenRund")) ohren.push(`<circle cx="${zahl(kopfMitte[0] - k * 0.45)}" cy="${zahl(kopfMitte[1] - k * 0.8)}" r="${zahl(k * 0.42)}"/>`);
   if (hat("ohrenLang")) ohren.push(`<ellipse cx="${zahl(kopfMitte[0] - k * 0.85)}" cy="${zahl(kopfMitte[1] - k * 0.7)}" rx="${zahl(k * 0.72)}" ry="${zahl(k * 0.28)}" transform="rotate(-30 ${zahl(kopfMitte[0] - k * 0.85)} ${zahl(kopfMitte[1] - k * 0.7)})"/>`);
   if (hat("ohrenSchlapp")) ohren.push(`<ellipse cx="${zahl(kopfMitte[0] - k * 0.55)}" cy="${zahl(kopfMitte[1] + k * 0.1)}" rx="${zahl(k * 0.38)}" ry="${zahl(k * 0.9)}" transform="rotate(18 ${zahl(kopfMitte[0] - k * 0.55)} ${zahl(kopfMitte[1] + k * 0.1)})"/>`);
+  if (hat("elefantenohren")) ohren.push(weich([[kopfMitte[0] - k * 0.1, kopfMitte[1] - k * 0.85], [kopfMitte[0] - k * 1.05, kopfMitte[1] - k * 0.75], [kopfMitte[0] - k * 1.3, kopfMitte[1] + k * 0.2], [kopfMitte[0] - k * 0.75, kopfMitte[1] + k * 1.15], [kopfMitte[0] - k * 0.15, kopfMitte[1] + k * 0.5]]));
   kopfTeile.push(...ohren);
 
   // ---------- Schwanz ----------
@@ -720,13 +730,23 @@ export function wesenMalen(m: Mischung): string {
     const [x, y] = schnauze > 4 ? [schnauzeSpitze[0] - 6, schnauzeSpitze[1]] : [kopfMitte[0] + k * 0.8, kopfMitte[1] + k * 0.2];
     vorne += `<path d="M${zahl(x)} ${zahl(y)} l28 -8 M${zahl(x)} ${zahl(y + 3)} l30 1 M${zahl(x)} ${zahl(y + 6)} l26 9" stroke="${LINIE}" stroke-width="1.8" fill="none"/>`;
   }
-  if (schnauze > 4 && !hat("ruesselscheibe") && !hat("ruessel")) {
+  if (schnauze > 4 && !hat("ruesselscheibe") && !hat("ruessel") && !hat("elefantenruessel")) {
     vorne += `<ellipse cx="${zahl(schnauzeSpitze[0] - 3)}" cy="${zahl(schnauzeSpitze[1] - p.schnauzeDicke * 0.3)}" rx="3" ry="2.2" fill="${LINIE}"/>`;
   }
   if (hat("ruesselscheibe") && schnauze > 4) {
     vorne += `<ellipse cx="${zahl(schnauzeSpitze[0] + 3)}" cy="${zahl(schnauzeSpitze[1] - 4)}" rx="2" ry="3" fill="${LINIE}"/><ellipse cx="${zahl(schnauzeSpitze[0] + 3)}" cy="${zahl(schnauzeSpitze[1] + 5)}" rx="2" ry="3" fill="${LINIE}"/>`;
   }
 
+  // Elefantenohr: eine Linie innen, damit man das Ohr vor dem Kopf sieht
+  if (hat("elefantenohren")) {
+    vorne += `<path d="M${zahl(kopfMitte[0] - k * 0.25)} ${zahl(kopfMitte[1] - k * 0.6)} Q${zahl(kopfMitte[0] - k * 1.15)} ${zahl(kopfMitte[1] - k * 0.5)} ${zahl(kopfMitte[0] - k * 0.75)} ${zahl(kopfMitte[1] + k * 0.9)}" stroke="${LINIE}" stroke-width="2.5" fill="none" opacity="0.6"/>`;
+  }
+  // Stoßzähne: zwei weiße, nach vorne gebogene Zähne
+  if (hat("stosszaehne")) {
+    const x = kopfMitte[0] + k * 0.75;
+    const y = kopfMitte[1] + k * 0.55;
+    vorne += form(`M${zahl(x - 6)} ${zahl(y - 4)} Q${zahl(x + k * 0.2)} ${zahl(y + k * 0.9)} ${zahl(x + k * 1.25)} ${zahl(y + k * 0.35)} Q${zahl(x + k * 0.3)} ${zahl(y + k * 0.55)} ${zahl(x + 6)} ${zahl(y - 6)} Z`, "#fffbea", 2.5);
+  }
   // Fühler
   if (hat("fuehler")) {
     const bx = kopfMitte[0] + k * 0.1;
@@ -744,7 +764,7 @@ export function wesenMalen(m: Mischung): string {
   // ---------- Der Bildausschnitt: so groß, dass das ganze Tier hineinpasst ----------
   let links = Math.min(cx - rx * 1.2, schwanzSpitze[0] - (hat("schwanzflosse") ? 30 + p.schwanzDicke : hat("schwanzfedern") ? 66 : 14));
   if (hat("falterfluegel")) links = Math.min(links, cx + rx * 0.1 - Math.max(72, rx * 1.1) * 1.15);
-  const rechts = Math.max(cx + rx * 1.15, schnauzeSpitze[0] + 16, kopfMitte[0] + k * (mitSchnabel ? 2.2 : 1.3), hat("fuehler") ? kopfMitte[0] + k * 0.1 + 66 : 0, hat("schnurrhaare") ? schnauzeSpitze[0] + 34 : 0);
+  const rechts = Math.max(cx + rx * 1.15, schnauzeSpitze[0] + 16, kopfMitte[0] + k * (mitSchnabel ? 2.2 : 1.3), hat("fuehler") ? kopfMitte[0] + k * 0.1 + 66 : 0, hat("schnurrhaare") ? schnauzeSpitze[0] + 34 : 0, hat("elefantenruessel") || hat("stosszaehne") ? kopfMitte[0] + k * 2.1 : 0);
   let obenY = Math.min(kopfMitte[1] - k * (hat("ohrenSpitz") ? 1.9 : 1.3), cy - rOben - 14);
   if (hat("geweih")) obenY = Math.min(obenY, kopfMitte[1] - k * 0.75 - (88 * k) / 22);
   if (hat("hoerner")) obenY = Math.min(obenY, kopfMitte[1] - k * 2);
