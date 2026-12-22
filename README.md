@@ -89,5 +89,8 @@ Das Spiel ist als Webseite auf claude.ai: https://claude.ai/artifact/7opgN6XdpRJ
   dem Handy in einem richtigen Browser (Android: in WhatsApp über ⋮ „Öffnen mit“ Chrome), und sie läuft ohne Internet.
   Vorschauen (die von WhatsApp, die Dateivorschau auf dem iPhone) schalten Programme ab; dann zeigt die Datei oben
   einen Hinweis, wie man sie richtig öffnet. Die Spielstände bleiben in dem Browser, mit dem man sie öffnet.
+- `docs/index.html` ist dieselbe Datei für eine Spiel-Seite auf GitHub Pages. Dort wird nur der Ordner `docs/`
+  gezeigt, die Ideen und Fotos nicht. Einschalten: Settings → Pages → „Deploy from a branch“, Zweig `main`, Ordner
+  `/docs`. Bei einem privaten Repository geht das nur mit einem bezahlten GitHub-Konto.
 
 `npm run check` prüft, ob der TypeScript-Code stimmt.

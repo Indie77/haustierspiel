@@ -3,9 +3,10 @@
 // - dist/zoo.html zum Verschicken, zum Beispiel über WhatsApp: eine ganze Webseite, die ohne Internet läuft.
 //   Ihr Programm ist ein gewöhnliches Script (kein Modul), damit es auch in einfachen Browsern läuft. Oben steht ein
 //   Hinweis für Handys, die die Datei nur als Vorschau ohne Programm zeigen; läuft das Programm, entfernt es ihn.
+// - docs/index.html: dieselbe Datei für die Spiel-Seite auf GitHub Pages (Quelle: Zweig main, Ordner /docs).
 
 import { execSync } from "node:child_process";
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 
 execSync("npx tsc && npx vite build", { stdio: "inherit" });
 
@@ -60,4 +61,7 @@ ${js}
 
 writeFileSync("dist/handy.html", handy);
 writeFileSync("dist/zoo.html", ganz);
-console.log("Fertig: dist/handy.html und dist/zoo.html");
+// Dieselbe Datei als Spiel-Seite für GitHub Pages: nur der Ordner docs/ wird dort gezeigt, sonst nichts.
+mkdirSync("docs", { recursive: true });
+writeFileSync("docs/index.html", ganz);
+console.log("Fertig: dist/handy.html, dist/zoo.html und docs/index.html");
