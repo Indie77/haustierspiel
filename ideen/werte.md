@@ -25,21 +25,22 @@ Die Werte passen zu den vier Sachen aus Version 1 (siehe [tiere.md](tiere.md)): 
 | Tiger 🐅 | 1 | 5 | 3 | 3 | 12 ✅ |
 | Wildschwein 🐗 | 1 | 5 | 5 | 1 | 12 ✅ |
 | Eisbär 🐻‍❄️ | 1 | 7 | 3 | 1 | 12 ✅ |
+| Wolf 🐺 | 4 | 3 | 3 | 2 | 12 ✅ |
+| Hirsch 🦌 | 2 | 4 | 3 | 3 | 12 ✅ |
+| Schlange 🐍 | 3 | 2 | 6 | 1 | 12 ✅ |
+| Krokodil 🐊 | 1 | 2 | 7 | 2 | 12 ✅ |
+| Gorilla 🦍 | 4 | 3 | 1 | 4 | 12 ✅ |
+| Emu | 2 | 4 | 3 | 3 | 12 ✅ |
+| Qualle 🪼 | 1 | 4 | 6 | 1 | 12 ✅ |
 
-## Hier fehlen noch die Punkte (27 Tiere)
+## Hier fehlen noch die Punkte (20 Tiere)
 
 | Tier | 💛 Lieb | 🍖 Hungrig | 🟤 Dreckig | ⚽ Verspielt | Summe |
 |---|---|---|---|---|---|
-| Wolf 🐺 | | | | | |
-| Hirsch 🦌 | | | | | |
-| Schlange 🐍 | | | | | |
-| Emu | | | | | |
 | Nacktmull | | | | | |
 | Igel 🦔 | | | | | |
-| Krokodil 🐊 | | | | | |
 | Schmetterling 🦋 | | | | | |
 | Schildkröte 🐢 | | | | | |
-| Qualle 🪼 | | | | | |
 | Erdmännchen | | | | | |
 | Kuh 🐮 | | | | | |
 | Schaf 🐑 | | | | | |
@@ -49,7 +50,6 @@ Die Werte passen zu den vier Sachen aus Version 1 (siehe [tiere.md](tiere.md)): 
 | Delfin 🐬 | | | | | |
 | Orca | | | | | |
 | Panda 🐼 | | | | | |
-| Gorilla 🦍 | | | | | |
 | Papagei 🦜 | | | | | |
 | Hai 🦈 | | | | | |
 | Nashorn 🦏 | | | | | |
