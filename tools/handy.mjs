@@ -1,5 +1,6 @@
-// Baut den Tier-Mixer als eine einzige Datei, dist/handy.html, damit man sie als Webseite aufs Handy bringen kann.
-// Die Datei enthält nur Titel, Aussehen, Seite und Programm. Den Rest der Seite legt claude.ai beim Hochladen drumherum.
+// Baut das Spiel als je eine einzige Datei, damit man es aufs Handy bringen kann:
+// - dist/handy.html für claude.ai: nur Titel, Aussehen, Seite und Programm; den Rest legt claude.ai drumherum.
+// - dist/zoo.html zum Verschicken, zum Beispiel über WhatsApp: eine ganze Webseite, die ohne Internet läuft.
 
 import { execSync } from "node:child_process";
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -25,5 +26,25 @@ ${js}
 </script>
 `;
 
+const ganz = `<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+${titel}
+<style>
+${css}
+</style>
+</head>
+<body>
+${inhalt}
+<script type="module">
+${js}
+</script>
+</body>
+</html>
+`;
+
 writeFileSync("dist/handy.html", handy);
-console.log("Fertig: dist/handy.html");
+writeFileSync("dist/zoo.html", ganz);
+console.log("Fertig: dist/handy.html und dist/zoo.html");

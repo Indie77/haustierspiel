@@ -27,14 +27,15 @@ main {
   width: 100%;
   min-width: 0;
   max-width: 480px;
-  padding-block: 24px;
+  padding-top: max(12px, env(safe-area-inset-top, 0px));
+  padding-bottom: max(16px, env(safe-area-inset-bottom, 0px));
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
   text-align: center;
 }
 
-h1 { font-size: clamp(1.8rem, 8vw, 2.2rem); margin: 0 0 4px; }
-.hilfe { color: var(--leise); margin: 0 0 16px; font-size: 1.05rem; }
+h1 { font-size: clamp(1.5rem, 7vw, 2rem); margin: 0 0 2px; }
+.hilfe { color: var(--leise); margin: 0 0 10px; font-size: 1rem; }
 
 .tier {
   background: var(--karte);
@@ -50,7 +51,7 @@ h1 { font-size: clamp(1.8rem, 8vw, 2.2rem); margin: 0 0 4px; }
   max-width: 420px;
   margin: 0 auto;
 }
-.bild svg { width: 100%; height: auto; max-height: 42svh; display: block; margin: 0 auto; }
+.bild svg { width: 100%; height: auto; max-height: 30svh; display: block; margin: 0 auto; }
 
 .tier h2 { font-size: clamp(1.4rem, 7vw, 2rem); line-height: 1.15; margin: 12px 0 4px; overflow-wrap: anywhere; hyphens: auto; }
 .rezept { color: var(--leise); font-size: 1.2rem; margin: 0; min-height: 1.5em; }
@@ -190,47 +191,48 @@ h1 { font-size: clamp(1.8rem, 8vw, 2.2rem); margin: 0 0 4px; }
   cursor: pointer;
 }
 
-.hallo { font-size: 1.6rem; font-weight: 800; margin: 0 0 4px; overflow-wrap: anywhere; }
+.hallo { font-size: 1.25rem; font-weight: 800; margin: 0 0 6px; overflow-wrap: anywhere; }
 
 /* ---------- Die Wiese: ein Tier zähmen ---------- */
 
-.wieseKarte { margin-bottom: 12px; padding-block: 10px; }
-.wieseKarte .bild svg { max-height: 26svh; }
-.wieseKarte h2 { font-size: clamp(1.4rem, 7vw, 2rem); margin: 8px 0 10px; overflow-wrap: anywhere; }
+.wieseKarte { margin-bottom: 8px; padding: 8px 12px 10px; border-radius: 20px; }
+.wieseKarte .bild svg { max-height: 24svh; }
+.wieseKarte h2 { font-size: clamp(1.2rem, 6vw, 1.6rem); margin: 4px 0 2px; overflow-wrap: anywhere; }
+.wieseKarte .rezept { font-size: 1rem; min-height: 0; margin-bottom: 6px; }
 
 /* Die 10 Punkte: grün oder rot. */
-.punkte { display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; }
-.punkte .punkt { width: 24px; height: 24px; border-radius: 50%; border: 2px solid rgba(0, 0, 0, 0.25); }
+.punkte { display: flex; justify-content: center; gap: 5px; flex-wrap: wrap; margin-top: 6px; }
+.punkte .punkt { width: 20px; height: 20px; border-radius: 50%; border: 2px solid rgba(0, 0, 0, 0.25); }
 .punkte .gruen { background: #3cb043; }
 .punkte .rot { background: #e0344a; }
 
-.fehl { margin: 10px 0 0; color: var(--leise); font-size: 1.05rem; letter-spacing: 0.05em; }
+.fehl { margin: 6px 0 0; color: var(--leise); font-size: 0.95rem; letter-spacing: 0.05em; }
 
-.wieseMeldung { min-height: 2.6em; margin: 0 0 8px; font-size: 1.15rem; font-weight: 600; }
+.wieseMeldung { min-height: 2.5em; margin: 0 0 6px; font-size: 1rem; font-weight: 600; line-height: 1.25; }
 
 /* Die vier Sachen: zwei nebeneinander. */
-.sachen { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sachen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .sache {
   display: grid;
   justify-items: center;
   gap: 4px;
-  padding: 12px 6px;
+  padding: 10px 2px;
   border: none;
   border-radius: 20px;
   background: var(--knopf);
   color: #3b2a1a;
-  font: 700 1.1rem system-ui, sans-serif;
+  font: 700 clamp(0.78rem, 3.4vw, 0.95rem)/1.15 system-ui, sans-serif;
   box-shadow: 0 5px 0 #d9a520;
   cursor: pointer;
 }
 .sache:active { transform: translateY(4px); box-shadow: 0 1px 0 #d9a520; }
-.sacheBild { font-size: 2.2rem; line-height: 1; }
+.sacheBild { font-size: 1.9rem; line-height: 1; }
 
-.ende { display: grid; gap: 12px; justify-items: center; }
-.endeText { font-size: 1.5rem; font-weight: 800; margin: 0; }
+.ende { display: grid; gap: 10px; justify-items: center; }
+.endeText { font-size: 1.25rem; font-weight: 800; margin: 0; }
 
 /* Deine Tiere: die Liste der gezähmten Tiere und die Münzen. */
-.deineTiere { margin-top: 24px; background: var(--karte); border-radius: 20px; padding: 14px 16px; text-align: left; }
+.deineTiere { margin-top: 16px; background: var(--karte); border-radius: 20px; padding: 14px 16px; text-align: left; }
 .deineTiere h3 { margin: 0; font-size: 1.3rem; }
 .muenzen { margin: 2px 0 10px; font-weight: 700; color: var(--leise); }
 .freundeListe { display: grid; gap: 8px; }
@@ -256,3 +258,11 @@ h1 { font-size: clamp(1.8rem, 8vw, 2.2rem); margin: 0 0 4px; }
   0%, 100% { transform: translateY(0); }
   40% { transform: translateY(-18px); }
 }
+
+/* Die Kopfzeile der Wiese: "Anfang" links, die Begrüßung daneben. */
+.kopf { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.kopf .zurueck { margin: 0; padding: 6px 0; font-size: 0.95rem; flex: none; }
+.kopf .hallo { margin: 0; flex: 1; text-align: right; }
+.kopf .mixerTitel { margin: 0; flex: 1; text-align: right; font-size: clamp(1.3rem, 6vw, 1.8rem); }
+#mixer .tier { margin-bottom: 12px; padding: 10px 12px; }
+#mixer .meldung { margin-top: 6px; }

@@ -76,13 +76,16 @@ und die Adresse öffnen, die dann angezeigt wird (meistens http://localhost:5173
 - `src/werte.ts`: die Werte der Tiere (lieb, hungrig, dreckig, verspielt).
 - `src/style.css`: Farben und Aussehen.
 - `index.html`: die Seite selbst.
-- `tools/handy.mjs`: baut die Handy-Webseite.
+- `tools/handy.mjs`: baut die Handy-Webseite und die Datei zum Verschicken.
 
 ### Auf dem Handy
 
-Der Tier-Mixer ist als Webseite auf claude.ai: https://claude.ai/artifact/7opgN6XdpRJLK7kdnyaaue
+Das Spiel ist als Webseite auf claude.ai: https://claude.ai/artifact/7opgN6XdpRJLK7kdnyaaue
 
-`npm run handy` baut die Seite neu als eine einzige Datei, `dist/handy.html`. Die wird dann unter derselben Adresse
-neu hochgeladen.
+`npm run handy` baut zwei Dateien:
+
+- `dist/handy.html` wird unter der claude.ai-Adresse neu hochgeladen.
+- `dist/zoo.html` ist das ganze Spiel in einer Datei zum Verschicken, zum Beispiel über WhatsApp. Man öffnet sie auf
+  dem Handy im Browser, und sie läuft ohne Internet. Die Spielstände bleiben in dem Browser, mit dem man sie öffnet.
 
 `npm run check` prüft, ob der TypeScript-Code stimmt.

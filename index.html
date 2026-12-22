@@ -36,7 +36,10 @@
       </section>
 
       <section id="wiese" hidden>
-        <p id="hallo" class="hallo"></p>
+        <div class="kopf">
+          <button class="zurueck" data-zurueck>← Anfang</button>
+          <p id="hallo" class="hallo"></p>
+        </div>
         <div class="tier wieseKarte">
           <div id="wieseBild" class="bild"></div>
           <h2 id="wieseName"></h2>
@@ -56,11 +59,13 @@
           <p id="muenzen" class="muenzen"></p>
           <div id="freundeListe" class="freundeListe"></div>
         </section>
-        <button class="zurueck" data-zurueck>← Zum Anfang</button>
       </section>
 
       <section id="mixer" hidden>
-        <h1>Tier-Mixer</h1>
+        <div class="kopf">
+          <button class="zurueck" data-zurueck>← Anfang</button>
+          <h1 class="mixerTitel">Tier-Mixer</h1>
+        </div>
         <p class="hilfe">Tipp auf den Würfel, dann entsteht ein neues Tier!</p>
 
         <div id="tier" class="tier">
@@ -74,7 +79,6 @@
           <button id="aufnahme" class="aufnahme" aria-label="Aufnahme starten"><span class="punkt"></span><span id="aufnahmeText">Aufnehmen</span></button>
         </div>
         <p id="meldung" class="meldung" aria-live="polite"></p>
-        <button class="zurueck" data-zurueck>← Zum Anfang</button>
       </section>
     </main>
     <script type="module" src="/src/main.ts"></script>
