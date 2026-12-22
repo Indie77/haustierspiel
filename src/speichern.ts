@@ -10,16 +10,24 @@ interface ClaudeSeite {
   use(name: "downloads"): Promise<Downloads | null>;
 }
 
-const claude = (window as unknown as { claude?: ClaudeSeite }).claude;
+// Nur echtes claude.ai hat window.claude.use. Manche Apps, die Dateien anzeigen, haben auch ein window.claude,
+// aber ein anderes; dort lädt der Browser die Datei einfach herunter wie überall sonst.
+const gefunden = (window as unknown as { claude?: Partial<ClaudeSeite> }).claude;
+const claude = typeof gefunden?.use === "function" ? (gefunden as ClaudeSeite) : undefined;
 
 // Schon beim Laden fragen, ob Speichern geht, damit es beim Stopp sofort klappt.
+// Was hier auch schiefgeht, darf das Spiel nicht anhalten.
 let downloads: Downloads | null = null;
-claude
-  ?.use("downloads")
-  .then((d) => {
-    downloads = d;
-  })
-  .catch(() => {});
+try {
+  claude
+    ?.use("downloads")
+    .then((d) => {
+      downloads = d;
+    })
+    .catch(() => {});
+} catch {
+  // Speichern geht dann eben nicht; alles andere läuft weiter.
+}
 
 // Gibt zurück, was passiert ist, als kurzen Satz für die Anzeige.
 export async function speichern(datei: Blob, dateiname: string): Promise<string> {
