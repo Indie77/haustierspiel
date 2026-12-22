@@ -3,6 +3,18 @@
 Ein Spiel über Haustiere, das sich die Kinder aus dem Programmierkurs ausgedacht haben. Alle Ideen stehen im Ordner
 [ideen](ideen/README.md).
 
+## Der Anfang: Zoo 🦓
+
+Das Spiel heißt erst mal **Zoo** (der richtige Name kommt später). Auf der grünen Startseite steht das bunte Zoo-Logo
+mit zwei Knöpfen:
+
+- **Neues Spiel starten:** Das Spiel fragt nach deinem Namen und fängt an.
+- **Spiel weitermachen:** Hier stehen alle Spiele, die auf diesem Handy schon angefangen wurden. Tipp eins an, dann
+  geht es weiter.
+
+Die Namen bleiben nur auf dem Handy, im Speicher des Browsers. Sie werden nie hochgeladen. Nach dem Namen kommt im
+Moment der Tier-Mixer, bis es das richtige Spiel gibt.
+
 ## Der Tier-Mixer 🎲
 
 Der erste Baustein: Man tippt auf den Würfel, und zwei zufällige Tiere verschmelzen zu einem neuen Tier. Der Name
@@ -44,6 +56,8 @@ und die Adresse öffnen, die dann angezeigt wird (meistens http://localhost:5173
 - `src/speichern.ts`: speichert das GIF auf dem Gerät.
 - `src/mixer.ts`: wie aus zwei Tieren ein neues wird.
 - `src/main.ts`: verbindet den Würfel mit dem Mixer und zeigt das Tier an.
+- `src/start.ts`: der Anfang mit Logo, Name und der Liste der Spiele.
+- `src/spielstand.ts`: merkt sich die Spiele auf dem Handy (nur dort).
 - `src/style.css`: Farben und Aussehen.
 - `index.html`: die Seite selbst.
 - `tools/handy.mjs`: baut die Handy-Webseite.

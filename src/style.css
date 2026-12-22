@@ -1,9 +1,9 @@
 :root {
   color-scheme: light dark;
-  --hintergrund: light-dark(#fff7e6, #241a10);
-  --karte: light-dark(#ffffff, #342617);
-  --schrift: light-dark(#3b2a1a, #fbecd6);
-  --leise: light-dark(#8a6f55, #cdb193);
+  --hintergrund: light-dark(#8fd16a, #1f3d1a);
+  --karte: light-dark(#ffffff, #2c4a25);
+  --schrift: light-dark(#1f3314, #eaf7df);
+  --leise: light-dark(#35551f, #b5d6a0);
   --knopf: #ffcc4d;
 }
 :root[data-theme="light"] { color-scheme: light; }
@@ -110,3 +110,84 @@ h1 { font-size: clamp(1.8rem, 8vw, 2.2rem); margin: 0 0 4px; }
 @media (prefers-reduced-motion: reduce) { .aufnahme.laeuft .punkt { animation: none; } }
 
 .meldung { min-height: 1.5em; margin: 12px 0 0; color: var(--leise); }
+
+/* ---------- Der Anfang: Logo, Name, Liste der Spiele ---------- */
+
+[hidden] { display: none !important; }
+
+.anfang { display: grid; gap: 20px; justify-items: center; }
+
+/* Das bunte Zoo-Logo: jeder Buchstabe hat eine eigene Farbe und kippt ein bisschen. */
+.logo {
+  font: 900 clamp(5rem, 32vw, 9rem)/1 "Arial Rounded MT Bold", "Comic Sans MS", system-ui, sans-serif;
+  margin: 24px 0 0;
+  letter-spacing: 0.02em;
+}
+.logo span {
+  display: inline-block;
+  color: #fff;
+  -webkit-text-stroke: 6px #1f3314;
+  paint-order: stroke fill;
+  text-shadow: 0 8px 0 rgba(0, 0, 0, 0.2);
+}
+.logo span:nth-child(1) { color: #ff5a5f; transform: rotate(-8deg); }
+.logo span:nth-child(2) { color: #ffcc4d; transform: translateY(-10px) rotate(6deg); }
+.logo span:nth-child(3) { color: #4db8ff; transform: rotate(-4deg); }
+.tiere { font-size: 2.2rem; margin: 0; letter-spacing: 0.1em; }
+
+.startKnoepfe { display: grid; gap: 16px; width: 100%; max-width: 320px; }
+
+.gross {
+  min-height: 64px;
+  width: 100%;
+  border: none;
+  border-radius: 20px;
+  background: var(--knopf);
+  color: #3b2a1a;
+  font: 700 1.3rem system-ui, sans-serif;
+  box-shadow: 0 6px 0 #d9a520;
+  cursor: pointer;
+}
+.gross:active { transform: translateY(4px); box-shadow: 0 2px 0 #d9a520; }
+.gross.zweiter { background: #ffffff; box-shadow: 0 6px 0 #b9c9ae; }
+.gross:disabled { opacity: 0.45; cursor: default; transform: none; }
+
+#nameForm { display: grid; gap: 12px; width: 100%; max-width: 320px; margin-top: 32px; }
+.frage { font-size: 1.8rem; font-weight: 800; margin: 0; }
+.nameFeld {
+  font: 600 1.5rem system-ui, sans-serif;
+  text-align: center;
+  padding: 14px;
+  border: 3px solid #1f3314;
+  border-radius: 16px;
+  width: 100%;
+}
+.leise { color: var(--leise); margin: 0; }
+
+.spielListe { display: grid; gap: 12px; width: 100%; max-width: 320px; }
+.spielKnopf {
+  display: grid;
+  gap: 2px;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 18px;
+  background: var(--karte);
+  color: var(--schrift);
+  text-align: left;
+  font: 1rem system-ui, sans-serif;
+  cursor: pointer;
+}
+.spielKnopf strong { font-size: 1.4rem; overflow-wrap: anywhere; }
+.spielKnopf span { color: var(--leise); }
+
+.zurueck {
+  background: none;
+  border: none;
+  color: var(--schrift);
+  font: 600 1.1rem system-ui, sans-serif;
+  padding: 12px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.hallo { font-size: 1.6rem; font-weight: 800; margin: 0 0 4px; overflow-wrap: anywhere; }

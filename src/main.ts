@@ -1,5 +1,6 @@
 // Verbindet den Würfel-Knopf mit dem Tier-Mixer und zeigt das neue Tier an.
 
+import "./start";
 import * as aufnahme from "./aufnahme";
 import { tiereMischen, zweiTiere } from "./mixer";
 import { speichern } from "./speichern";

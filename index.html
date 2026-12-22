@@ -4,25 +4,53 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="claude:viewport-fit-sides" content="cover" />
-    <title>Tier-Mixer</title>
+    <title>Zoo</title>
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
     <main>
-      <h1>Tier-Mixer</h1>
-      <p class="hilfe">Tipp auf den Würfel, dann entsteht ein neues Tier!</p>
+      <section id="start" class="anfang">
+        <h1 class="logo" aria-label="Zoo"><span>Z</span><span>o</span><span>o</span></h1>
+        <p class="tiere" aria-hidden="true">🦓 🐘 🦜 🐊 🐼</p>
+        <div class="startKnoepfe">
+          <button id="neu" class="gross">Neues Spiel starten</button>
+          <button id="weiter" class="gross zweiter">Spiel weitermachen</button>
+        </div>
+      </section>
 
-      <div id="tier" class="tier">
-        <div id="bild" class="bild"></div>
-        <h2 id="name">Noch kein Tier</h2>
-        <p id="rezept" class="rezept"></p>
-      </div>
+      <section id="nameSeite" class="anfang" hidden>
+        <form id="nameForm">
+          <label for="nameFeld" class="frage">Wie heißt du?</label>
+          <input id="nameFeld" class="nameFeld" maxlength="20" autocomplete="off" />
+          <p class="leise">Dein Name bleibt nur auf diesem Handy.</p>
+          <button class="gross">Los geht's!</button>
+        </form>
+        <button class="zurueck" data-zurueck>← Zurück</button>
+      </section>
 
-      <div class="knoepfe">
-        <button id="wuerfel" class="wuerfel" aria-label="Würfeln">🎲</button>
-        <button id="aufnahme" class="aufnahme" aria-label="Aufnahme starten"><span class="punkt"></span><span id="aufnahmeText">Aufnehmen</span></button>
-      </div>
-      <p id="meldung" class="meldung" aria-live="polite"></p>
+      <section id="liste" class="anfang" hidden>
+        <h2 class="frage">Welches Spiel?</h2>
+        <div id="spielListe" class="spielListe"></div>
+        <button class="zurueck" data-zurueck>← Zurück</button>
+      </section>
+
+      <section id="spiel" hidden>
+        <p id="hallo" class="hallo"></p>
+        <p class="hilfe">Tipp auf den Würfel, dann entsteht ein neues Tier!</p>
+
+        <div id="tier" class="tier">
+          <div id="bild" class="bild"></div>
+          <h2 id="name">Noch kein Tier</h2>
+          <p id="rezept" class="rezept"></p>
+        </div>
+
+        <div class="knoepfe">
+          <button id="wuerfel" class="wuerfel" aria-label="Würfeln">🎲</button>
+          <button id="aufnahme" class="aufnahme" aria-label="Aufnahme starten"><span class="punkt"></span><span id="aufnahmeText">Aufnehmen</span></button>
+        </div>
+        <p id="meldung" class="meldung" aria-live="polite"></p>
+        <button class="zurueck" data-zurueck>← Zum Anfang</button>
+      </section>
     </main>
     <script type="module" src="/src/main.ts"></script>
   </body>
