@@ -13,6 +13,18 @@ Die Kinder haben sich für jedes Tier vier Werte ausgedacht:
 
 Die Werte passen zu den vier Sachen aus Version 1 (siehe [tiere.md](tiere.md)): Streicheln, Füttern, Reinigen und Spielen.
 
+## Wenn zwei Tiere gemischt werden
+
+Die Kinder haben am 22. Dezember festgelegt, wie ein Mischtier seine Punkte bekommt:
+
+1. **Zusammenzählen:** Die Punkte beider Tiere werden bei jedem Wert addiert. Das sind zusammen immer 24.
+2. **Halbieren:** Jeder Wert wird durch 2 geteilt. So hat das Mischtier wieder genau 12 Punkte.
+3. **Halbe Punkte:** Kommt ein halber Punkt heraus, kommen immer zwei halbe zusammen vor. **Der Würfel entscheidet**, welcher Wert aufrundet; der andere rundet ab. 🎲
+
+Beispiel Katze 🐈 (5, 2, 1, 4) und Krokodil 🐊 (1, 2, 7, 2): zusammen 6, 4, 8, 6, halbiert **3, 2, 4, 3** = 12.
+
+Beispiel Wolf 🐺 (4, 3, 3, 2) und Katze 🐈 (5, 2, 1, 4): zusammen 9, 5, 4, 6, halbiert 4½, 2½, 2, 3. Der Würfel macht daraus entweder **5, 2, 2, 3** oder **4, 3, 2, 3**. Beides sind 12.
+
 ## Die Punkte für jedes Tier
 
 | Tier | 💛 Lieb | 🍖 Hungrig | 🟤 Dreckig | ⚽ Verspielt | Summe |
