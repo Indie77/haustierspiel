@@ -86,6 +86,8 @@ Das Spiel ist als Webseite auf claude.ai: https://claude.ai/artifact/7opgN6XdpRJ
 
 - `dist/handy.html` wird unter der claude.ai-Adresse neu hochgeladen.
 - `dist/zoo.html` ist das ganze Spiel in einer Datei zum Verschicken, zum Beispiel über WhatsApp. Man öffnet sie auf
-  dem Handy im Browser, und sie läuft ohne Internet. Die Spielstände bleiben in dem Browser, mit dem man sie öffnet.
+  dem Handy in einem richtigen Browser (Android: in WhatsApp über ⋮ „Öffnen mit“ Chrome), und sie läuft ohne Internet.
+  Vorschauen (die von WhatsApp, die Dateivorschau auf dem iPhone) schalten Programme ab; dann zeigt die Datei oben
+  einen Hinweis, wie man sie richtig öffnet. Die Spielstände bleiben in dem Browser, mit dem man sie öffnet.
 
 `npm run check` prüft, ob der TypeScript-Code stimmt.

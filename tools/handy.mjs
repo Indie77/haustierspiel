@@ -1,6 +1,8 @@
 // Baut das Spiel als je eine einzige Datei, damit man es aufs Handy bringen kann:
 // - dist/handy.html für claude.ai: nur Titel, Aussehen, Seite und Programm; den Rest legt claude.ai drumherum.
 // - dist/zoo.html zum Verschicken, zum Beispiel über WhatsApp: eine ganze Webseite, die ohne Internet läuft.
+//   Ihr Programm ist ein gewöhnliches Script (kein Modul), damit es auch in einfachen Browsern läuft. Oben steht ein
+//   Hinweis für Handys, die die Datei nur als Vorschau ohne Programm zeigen; läuft das Programm, entfernt es ihn.
 
 import { execSync } from "node:child_process";
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -34,12 +36,23 @@ const ganz = `<!doctype html>
 ${titel}
 <style>
 ${css}
+.ohneProgramm { margin: 12px 16px 0; padding: 12px 16px; border-radius: 16px; background: #fff4cf; color: #3b2a1a; font: 1rem/1.4 system-ui, sans-serif; text-align: left; }
+.ohneProgramm p { margin: 0 0 6px; }
 </style>
 </head>
 <body>
+<div id="ohneProgramm" class="ohneProgramm">
+<p><strong>Die Knöpfe gehen nicht?</strong></p>
+<p>Dann zeigt dein Handy nur eine Vorschau, und darin läuft das Spiel nicht. Öffne die Datei in einem richtigen Browser:</p>
+<p><strong>Android:</strong> In WhatsApp auf die drei Punkte ⋮ tippen, dann „Öffnen mit“ und <strong>Chrome</strong> wählen.</p>
+<p><strong>iPhone:</strong> Das geht mit einer Datei leider kaum. Frag nach dem Link zum Spiel.</p>
+</div>
 ${inhalt}
-<script type="module">
+<script>
+(function () {
+"use strict";
 ${js}
+})();
 </script>
 </body>
 </html>

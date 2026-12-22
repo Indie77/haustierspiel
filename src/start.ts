@@ -10,6 +10,9 @@ function finde<T extends HTMLElement = HTMLElement>(id: string): T {
   return element as T;
 }
 
+// Läuft das Programm, braucht es den Hinweis für Vorschauen ohne Programm nicht (nur in dist/zoo.html).
+document.getElementById("ohneProgramm")?.remove();
+
 const seiten = ["start", "nameSeite", "liste", "wiese", "mixer"].map((id) => finde(id));
 
 function zeige(id: string): void {
