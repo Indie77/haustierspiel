@@ -15,6 +15,7 @@
         <div class="startKnoepfe">
           <button id="neu" class="gross">Neues Spiel starten</button>
           <button id="weiter" class="gross zweiter">Spiel weitermachen</button>
+          <button id="mixerKnopf" class="gross zweiter">Tier-Mixer 🎲</button>
         </div>
       </section>
 
@@ -34,8 +35,26 @@
         <button class="zurueck" data-zurueck>← Zurück</button>
       </section>
 
-      <section id="spiel" hidden>
+      <section id="wiese" hidden>
         <p id="hallo" class="hallo"></p>
+        <div class="tier wieseKarte">
+          <div id="wieseBild" class="bild"></div>
+          <h2 id="wieseName"></h2>
+          <div id="punkte" class="punkte" role="img"></div>
+          <p id="fehl" class="fehl"></p>
+        </div>
+        <p id="wieseMeldung" class="wieseMeldung" aria-live="polite"></p>
+        <div id="sachen" class="sachen"></div>
+        <div id="ende" class="ende" hidden>
+          <p id="endeText" class="endeText"></p>
+          <button id="naechstes" class="gross">Nächstes Tier</button>
+        </div>
+        <p id="freunde" class="freunde"></p>
+        <button class="zurueck" data-zurueck>← Zum Anfang</button>
+      </section>
+
+      <section id="mixer" hidden>
+        <h1>Tier-Mixer</h1>
         <p class="hilfe">Tipp auf den Würfel, dann entsteht ein neues Tier!</p>
 
         <div id="tier" class="tier">

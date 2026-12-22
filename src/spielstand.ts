@@ -6,6 +6,10 @@ export interface Spiel {
   name: string;
   gestartet: number;
   zuletzt: number;
+  tier?: string; // das Tier, das gerade auf der Wiese ist
+  gruen?: number; // wie viele der 10 Punkte grün sind
+  fehl?: number; // Fehlversuche seit dem letzten roten Punkt
+  freunde?: string[]; // die gezähmten Tiere
 }
 
 const SCHLUESSEL = "zoo-spiele";
@@ -35,12 +39,8 @@ export function neuesSpiel(name: string): Spiel {
   return spiel;
 }
 
-export function weiterspielen(id: string): Spiel | undefined {
-  const liste = alleSpiele();
-  const spiel = liste.find((s) => s.id === id);
-  if (spiel) {
-    spiel.zuletzt = Date.now();
-    merken(liste);
-  }
-  return spiel;
+// Schreibt ein Spiel neu in den Speicher, zum Beispiel nach jedem Versuch auf der Wiese.
+export function spielMerken(spiel: Spiel): void {
+  spiel.zuletzt = Date.now();
+  merken([spiel, ...alleSpiele().filter((s) => s.id !== spiel.id)]);
 }

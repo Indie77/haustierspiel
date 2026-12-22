@@ -25,6 +25,29 @@ Beispiel Katze 🐈 (5, 2, 1, 4) und Krokodil 🐊 (1, 2, 7, 2): zusammen 6, 4, 
 
 Beispiel Wolf 🐺 (4, 3, 3, 2) und Katze 🐈 (5, 2, 1, 4): zusammen 9, 5, 4, 6, halbiert 4½, 2½, 2, 3. Der Würfel macht daraus entweder **5, 2, 2, 3** oder **4, 3, 2, 3**. Beides sind 12.
 
+## Das erste Spiel: ein Tier zähmen 🐾
+
+So haben die Kinder es am 22. Dezember festgelegt:
+
+1. Nach dem Namen kommt man auf die grüne Wiese. Ein **echtes Tier** aus der Liste kommt vorbei, zufällig
+   ausgesucht, kein Mischtier.
+2. Das Tier hat **10 Punkte**. Am Anfang sind **3 grün** und **7 rot**.
+3. Man kann das Tier **streicheln, füttern, sauber machen oder mit ihm spielen**. Klappt es, wird **ein roter Punkt
+   grün**.
+4. Nach **3 Fehlversuchen** wird **ein grüner Punkt rot**, und das Zählen fängt wieder von vorn an.
+5. **10 grüne Punkte:** Das Tier ist zahm und gehört uns. 💚 **10 rote Punkte:** Das Tier läuft weg, und ein neues
+   kommt. ❌
+6. **Keine Uhr:** Das Tier wartet, so lange es will. Wer eine Woche nicht spielen darf, verliert nichts. (Florian
+   fand Zeitdruck unangenehm.)
+
+**Wie die Werte mitspielen:** Jede Sache gehört zu einem Wert: Streicheln zu 💛 Lieb, Füttern zu 🍖 Hungrig, Sauber
+machen zu 🟤 Dreckig, Spielen zu ⚽ Verspielt. Bei jedem Versuch würfelt das Spiel heimlich mit einem Würfel mit 12
+Seiten. Ist die Zahl so groß wie der Wert oder kleiner, klappt es. Beim Eisbären (7 Hungrig) klappt Füttern also 7
+von 12 Mal, Streicheln (1 Lieb) nur 1 von 12 Mal.
+
+**Warum 3 Fehlversuche:** Der Computer hat das Spiel tausende Male gegen sich selbst gespielt. Wer herausfindet, was
+ein Tier mag, zähmt fast jedes. Wer nur herumdrückt, verliert etwa 2 von 3 Tieren.
+
 ## Die Punkte für jedes Tier
 
 | Tier | 💛 Lieb | 🍖 Hungrig | 🟤 Dreckig | ⚽ Verspielt | Summe |

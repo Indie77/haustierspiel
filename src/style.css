@@ -191,3 +191,49 @@ h1 { font-size: clamp(1.8rem, 8vw, 2.2rem); margin: 0 0 4px; }
 }
 
 .hallo { font-size: 1.6rem; font-weight: 800; margin: 0 0 4px; overflow-wrap: anywhere; }
+
+/* ---------- Die Wiese: ein Tier zähmen ---------- */
+
+.wieseKarte { margin-bottom: 12px; padding-block: 10px; }
+.wieseKarte .bild svg { max-height: 26svh; }
+.wieseKarte h2 { font-size: clamp(1.4rem, 7vw, 2rem); margin: 8px 0 10px; overflow-wrap: anywhere; }
+
+/* Die 10 Punkte: grün oder rot. */
+.punkte { display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; }
+.punkte .punkt { width: 24px; height: 24px; border-radius: 50%; border: 2px solid rgba(0, 0, 0, 0.25); }
+.punkte .gruen { background: #3cb043; }
+.punkte .rot { background: #e0344a; }
+
+.fehl { margin: 10px 0 0; color: var(--leise); font-size: 1.05rem; letter-spacing: 0.05em; }
+
+.wieseMeldung { min-height: 2.6em; margin: 0 0 8px; font-size: 1.15rem; font-weight: 600; }
+
+/* Die vier Sachen: zwei nebeneinander. */
+.sachen { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sache {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 12px 6px;
+  border: none;
+  border-radius: 20px;
+  background: var(--knopf);
+  color: #3b2a1a;
+  font: 700 1.1rem system-ui, sans-serif;
+  box-shadow: 0 5px 0 #d9a520;
+  cursor: pointer;
+}
+.sache:active { transform: translateY(4px); box-shadow: 0 1px 0 #d9a520; }
+.sacheBild { font-size: 2.2rem; line-height: 1; }
+
+.ende { display: grid; gap: 12px; justify-items: center; }
+.endeText { font-size: 1.5rem; font-weight: 800; margin: 0; }
+
+.freunde { font-size: 1.6rem; margin: 16px 0 0; min-height: 1.2em; }
+
+.huepfen { animation: huepfen 0.45s; }
+@media (prefers-reduced-motion: reduce) { .huepfen { animation: none; } }
+@keyframes huepfen {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-18px); }
+}

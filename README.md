@@ -12,8 +12,19 @@ mit zwei Knöpfen:
 - **Spiel weitermachen:** Hier stehen alle Spiele, die auf diesem Handy schon angefangen wurden. Tipp eins an, dann
   geht es weiter.
 
-Die Namen bleiben nur auf dem Handy, im Speicher des Browsers. Sie werden nie hochgeladen. Nach dem Namen kommt im
-Moment der Tier-Mixer, bis es das richtige Spiel gibt.
+- **Tier-Mixer 🎲:** der Würfel, der zwei Tiere mischt (siehe unten).
+
+Die Namen und Spielstände bleiben nur auf dem Handy, im Speicher des Browsers. Sie werden nie hochgeladen.
+
+## Das erste Spiel: ein Tier zähmen 🐾
+
+Nach dem Namen kommt ein echtes Tier auf die grüne Wiese. Es hat 10 Punkte, am Anfang 3 grüne und 7 rote. Mit
+Streicheln, Füttern, Sauber machen und Spielen macht man rote Punkte grün; nach 3 Fehlversuchen wird ein grüner rot.
+10 grüne: Das Tier ist dein Freund. 10 rote: Es läuft weg. Wie leicht etwas klappt, hängt von den Werten des Tiers ab.
+Die ganze Regel steht in [ideen/werte.md](ideen/werte.md). Es gibt keine Uhr: Das Tier wartet, bis ihr wiederkommt.
+Bisher kommen nur die Tiere, die schon Werte haben.
+
+![Die Wiese](ideen/bilder/wiese.png)
 
 ## Der Tier-Mixer 🎲
 
@@ -58,6 +69,8 @@ und die Adresse öffnen, die dann angezeigt wird (meistens http://localhost:5173
 - `src/main.ts`: verbindet den Würfel mit dem Mixer und zeigt das Tier an.
 - `src/start.ts`: der Anfang mit Logo, Name und der Liste der Spiele.
 - `src/spielstand.ts`: merkt sich die Spiele auf dem Handy (nur dort).
+- `src/zaehmen.ts`: das Zähmen auf der Wiese.
+- `src/werte.ts`: die Werte der Tiere (lieb, hungrig, dreckig, verspielt).
 - `src/style.css`: Farben und Aussehen.
 - `index.html`: die Seite selbst.
 - `tools/handy.mjs`: baut die Handy-Webseite.

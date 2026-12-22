@@ -1,6 +1,8 @@
-// Der Anfang des Spiels: das Zoo-Logo, "Neues Spiel" mit dem Namen und "Weiterspielen" mit der Liste der Spiele.
+// Der Anfang des Spiels: das Zoo-Logo, "Neues Spiel" mit dem Namen, "Weiterspielen" mit der Liste der Spiele
+// und der Tier-Mixer.
 
-import { alleSpiele, neuesSpiel, type Spiel, weiterspielen } from "./spielstand";
+import { alleSpiele, neuesSpiel, type Spiel } from "./spielstand";
+import { wieseOeffnen } from "./zaehmen";
 
 function finde<T extends HTMLElement = HTMLElement>(id: string): T {
   const element = document.getElementById(id);
@@ -8,7 +10,7 @@ function finde<T extends HTMLElement = HTMLElement>(id: string): T {
   return element as T;
 }
 
-const seiten = ["start", "nameSeite", "liste", "spiel"].map((id) => finde(id));
+const seiten = ["start", "nameSeite", "liste", "wiese", "mixer"].map((id) => finde(id));
 
 function zeige(id: string): void {
   for (const seite of seiten) seite.hidden = seite.id !== id;
@@ -17,7 +19,8 @@ function zeige(id: string): void {
 
 function spielBeginnen(spiel: Spiel): void {
   finde("hallo").textContent = `Hallo ${spiel.name}! 👋`;
-  zeige("spiel");
+  wieseOeffnen(spiel);
+  zeige("wiese");
 }
 
 // ---------- Neues Spiel ----------
@@ -57,16 +60,18 @@ weiter.addEventListener("click", () => {
     const name = document.createElement("strong");
     name.textContent = spiel.name;
     const wann = document.createElement("span");
-    wann.textContent = `angefangen am ${datum(spiel.gestartet)}`;
+    const freunde = spiel.freunde?.length ?? 0;
+    wann.textContent = `angefangen am ${datum(spiel.gestartet)}${freunde ? `, ${freunde} ${freunde === 1 ? "Tier" : "Tiere"} gezähmt` : ""}`;
     knopf.append(name, wann);
-    knopf.addEventListener("click", () => {
-      const gefunden = weiterspielen(spiel.id);
-      if (gefunden) spielBeginnen(gefunden);
-    });
+    knopf.addEventListener("click", () => spielBeginnen(spiel));
     spielListe.append(knopf);
   }
   zeige("liste");
 });
+
+// ---------- Der Tier-Mixer ----------
+
+finde("mixerKnopf").addEventListener("click", () => zeige("mixer"));
 
 // ---------- Zurück zum Anfang ----------
 
