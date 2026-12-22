@@ -33,6 +33,8 @@ Die Werte passen zu den vier Sachen aus Version 1 (siehe [tiere.md](tiere.md)): 
 | Emu | 2 | 4 | 3 | 3 | 12 ✅ |
 | Qualle 🪼 | 1 | 4 | 6 | 1 | 12 ✅ |
 
+Die Punkte für Wolf, Hirsch, Schlange, Krokodil, Gorilla, Emu und Qualle kamen als Foto einer Tabelle: [werte-2.jpg](bilder/werte-2.jpg).
+
 ## Hier fehlen noch die Punkte (20 Tiere)
 
 | Tier | 💛 Lieb | 🍖 Hungrig | 🟤 Dreckig | ⚽ Verspielt | Summe |
