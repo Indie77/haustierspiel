@@ -24,6 +24,9 @@ Streicheln, Füttern, Sauber machen und Spielen macht man rote Punkte grün; nac
 Die ganze Regel steht in [ideen/werte.md](ideen/werte.md). Es gibt keine Uhr: Das Tier wartet, bis ihr wiederkommt.
 Bisher kommen nur die Tiere, die schon Werte haben.
 
+Gezähmte Tiere kommen in die Liste „Deine Tiere“. Hat man zwei echte Tiere gezähmt, schlägt das Spiel Mischtiere aus
+ihnen vor. Gezähmte Mischtiere kann man für Münzen verkaufen.
+
 ![Die Wiese](ideen/bilder/wiese.png)
 
 ## Der Tier-Mixer 🎲
@@ -69,7 +72,7 @@ und die Adresse öffnen, die dann angezeigt wird (meistens http://localhost:5173
 - `src/main.ts`: verbindet den Würfel mit dem Mixer und zeigt das Tier an.
 - `src/start.ts`: der Anfang mit Logo, Name und der Liste der Spiele.
 - `src/spielstand.ts`: merkt sich die Spiele auf dem Handy (nur dort).
-- `src/zaehmen.ts`: das Zähmen auf der Wiese.
+- `src/zaehmen.ts`: das Zähmen auf der Wiese, Mischtiere vorschlagen, verkaufen.
 - `src/werte.ts`: die Werte der Tiere (lieb, hungrig, dreckig, verspielt).
 - `src/style.css`: Farben und Aussehen.
 - `index.html`: die Seite selbst.

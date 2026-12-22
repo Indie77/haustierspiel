@@ -48,6 +48,20 @@ von 12 Mal, Streicheln (1 Lieb) nur 1 von 12 Mal.
 **Warum 3 Fehlversuche:** Der Computer hat das Spiel tausende Male gegen sich selbst gespielt. Wer herausfindet, was
 ein Tier mag, zähmt fast jedes. Wer nur herumdrückt, verliert etwa 2 von 3 Tieren.
 
+## Mischtiere zähmen und verkaufen 🧩🪙
+
+So haben die Kinder es am 22. Dezember festgelegt:
+
+1. Jedes gezähmte Tier kommt in die Liste **„Deine Tiere“**. Später wird daraus ein Zoo.
+2. Die gezähmten **echten Tiere** sind die Zutaten für Mischtiere. Wenn ein Tier gezähmt ist oder wegläuft und man
+   schon zwei verschiedene echte Tiere hat, **schlägt das Spiel ein Mischtier vor**: Es würfelt zwei davon aus (zum
+   Beispiel Vogel und Qualle: Quallenvogel oder Vogelqualle). Man kann das Mischtier zähmen oder ein wildes Tier
+   nehmen.
+3. Ein Mischtier wird genauso gezähmt wie ein echtes Tier. Seine Werte bekommt es mit der Mischregel oben.
+4. Man darf dasselbe Mischtier so oft zähmen, wie man will.
+5. Ein gezähmtes **Mischtier darf man verkaufen**, muss aber nicht. Dafür gibt es **Münzen**: vorerst 5 pro Tier
+   (die Zahl ist noch nicht festgelegt). **Echte Tiere werden nicht verkauft**, sie bleiben als Zutaten.
+
 ## Die Punkte für jedes Tier
 
 | Tier | 💛 Lieb | 🍖 Hungrig | 🟤 Dreckig | ⚽ Verspielt | Summe |

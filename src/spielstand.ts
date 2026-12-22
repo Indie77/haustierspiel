@@ -1,15 +1,29 @@
 // Merkt sich die Spiele auf diesem Handy. Alles bleibt im Speicher des Browsers (localStorage)
 // und wird nie hochgeladen, auch der Name nicht.
 
+import type { Werte } from "./werte";
+
+// Ein Tier auf der Wiese oder in der Liste: ein echtes Tier (nur "erstes") oder ein Mischtier aus zwei Tieren.
+// "wurf" bestimmt, wie das Mischtier aussieht; "werte" sind seine Werte nach der Mischregel.
+export interface Besuch {
+  erstes: string;
+  zweites?: string;
+  wurf?: number;
+  werte?: Werte;
+}
+
 export interface Spiel {
   id: string;
   name: string;
   gestartet: number;
   zuletzt: number;
-  tier?: string; // das Tier, das gerade auf der Wiese ist
+  besuch?: Besuch; // das Tier, das gerade auf der Wiese ist
+  tier?: string; // so hieß das Tier auf der Wiese in älteren Spielständen
   gruen?: number; // wie viele der 10 Punkte grün sind
   fehl?: number; // Fehlversuche seit dem letzten roten Punkt
-  freunde?: string[]; // die gezähmten Tiere
+  freunde?: (Besuch | string)[]; // die gezähmten Tiere (in älteren Spielständen nur ihre Namen)
+  vorschlag?: Besuch; // das Mischtier, das das Spiel gerade vorschlägt
+  muenzen?: number;
 }
 
 const SCHLUESSEL = "zoo-spiele";

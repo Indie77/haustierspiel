@@ -229,7 +229,26 @@ h1 { font-size: clamp(1.8rem, 8vw, 2.2rem); margin: 0 0 4px; }
 .ende { display: grid; gap: 12px; justify-items: center; }
 .endeText { font-size: 1.5rem; font-weight: 800; margin: 0; }
 
-.freunde { font-size: 1.6rem; margin: 16px 0 0; min-height: 1.2em; }
+/* Deine Tiere: die Liste der gezähmten Tiere und die Münzen. */
+.deineTiere { margin-top: 24px; background: var(--karte); border-radius: 20px; padding: 14px 16px; text-align: left; }
+.deineTiere h3 { margin: 0; font-size: 1.3rem; }
+.muenzen { margin: 2px 0 10px; font-weight: 700; color: var(--leise); }
+.freundeListe { display: grid; gap: 8px; }
+.freund { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 1.15rem; }
+.freund span { overflow-wrap: anywhere; }
+.verkaufen {
+  flex: none;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 2px solid #d9a520;
+  border-radius: 999px;
+  background: #fff4cf;
+  color: #3b2a1a;
+  font: 600 0.95rem system-ui, sans-serif;
+  cursor: pointer;
+}
+.verkaufen.sicher { background: #e0344a; border-color: #e0344a; color: #fff; }
+.ende .gross { max-width: 360px; }
 
 .huepfen { animation: huepfen 0.45s; }
 @media (prefers-reduced-motion: reduce) { .huepfen { animation: none; } }

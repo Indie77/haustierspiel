@@ -40,6 +40,7 @@
         <div class="tier wieseKarte">
           <div id="wieseBild" class="bild"></div>
           <h2 id="wieseName"></h2>
+          <p id="wieseRezept" class="rezept"></p>
           <div id="punkte" class="punkte" role="img"></div>
           <p id="fehl" class="fehl"></p>
         </div>
@@ -47,9 +48,14 @@
         <div id="sachen" class="sachen"></div>
         <div id="ende" class="ende" hidden>
           <p id="endeText" class="endeText"></p>
-          <button id="naechstes" class="gross">Nächstes Tier</button>
+          <button id="mischen" class="gross" hidden></button>
+          <button id="naechstes" class="gross zweiter">Wildes Tier</button>
         </div>
-        <p id="freunde" class="freunde"></p>
+        <section class="deineTiere">
+          <h3>Deine Tiere</h3>
+          <p id="muenzen" class="muenzen"></p>
+          <div id="freundeListe" class="freundeListe"></div>
+        </section>
         <button class="zurueck" data-zurueck>← Zum Anfang</button>
       </section>
 

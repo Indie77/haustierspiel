@@ -61,7 +61,7 @@ weiter.addEventListener("click", () => {
     name.textContent = spiel.name;
     const wann = document.createElement("span");
     const freunde = spiel.freunde?.length ?? 0;
-    wann.textContent = `angefangen am ${datum(spiel.gestartet)}${freunde ? `, ${freunde} ${freunde === 1 ? "Tier" : "Tiere"} gezähmt` : ""}`;
+    wann.textContent = `angefangen am ${datum(spiel.gestartet)}${freunde ? `, ${freunde} ${freunde === 1 ? "Tier" : "Tiere"}` : ""}${spiel.muenzen ? `, 🪙 ${spiel.muenzen}` : ""}`;
     knopf.append(name, wann);
     knopf.addEventListener("click", () => spielBeginnen(spiel));
     spielListe.append(knopf);
